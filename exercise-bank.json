@@ -1,0 +1,6038 @@
+{
+  "A1": {
+    "vocab": [
+      {
+        "es": "merhaba",
+        "ar": "مرحباً"
+      },
+      {
+        "es": "günaydın",
+        "ar": "صباح الخير"
+      },
+      {
+        "es": "iyi akşamlar",
+        "ar": "مساء الخير"
+      },
+      {
+        "es": "hoşça kal",
+        "ar": "وداعاً"
+      },
+      {
+        "es": "teşekkürler",
+        "ar": "شكراً"
+      },
+      {
+        "es": "lütfen",
+        "ar": "من فضلك"
+      },
+      {
+        "es": "evet",
+        "ar": "نعم"
+      },
+      {
+        "es": "hayır",
+        "ar": "لا"
+      },
+      {
+        "es": "ad",
+        "ar": "اسم"
+      },
+      {
+        "es": "soyadı",
+        "ar": "اسم العائلة"
+      },
+      {
+        "es": "anne",
+        "ar": "أم"
+      },
+      {
+        "es": "baba",
+        "ar": "أب"
+      },
+      {
+        "es": "kardeş",
+        "ar": "أخ أو أخت"
+      },
+      {
+        "es": "abla",
+        "ar": "أخت كبرى"
+      },
+      {
+        "es": "ağabey",
+        "ar": "أخ أكبر"
+      },
+      {
+        "es": "çocuk",
+        "ar": "طفل"
+      },
+      {
+        "es": "aile",
+        "ar": "عائلة"
+      },
+      {
+        "es": "dede",
+        "ar": "جد"
+      },
+      {
+        "es": "nine",
+        "ar": "جدة"
+      },
+      {
+        "es": "arkadaş",
+        "ar": "صديق"
+      },
+      {
+        "es": "ev",
+        "ar": "منزل"
+      },
+      {
+        "es": "oda",
+        "ar": "غرفة"
+      },
+      {
+        "es": "mutfak",
+        "ar": "مطبخ"
+      },
+      {
+        "es": "kapı",
+        "ar": "باب"
+      },
+      {
+        "es": "pencere",
+        "ar": "نافذة"
+      },
+      {
+        "es": "masa",
+        "ar": "طاولة"
+      },
+      {
+        "es": "sandalye",
+        "ar": "كرسي"
+      },
+      {
+        "es": "yatak",
+        "ar": "سرير"
+      },
+      {
+        "es": "anahtar",
+        "ar": "مفتاح"
+      },
+      {
+        "es": "lamba",
+        "ar": "مصباح"
+      },
+      {
+        "es": "su",
+        "ar": "ماء"
+      },
+      {
+        "es": "ekmek",
+        "ar": "خبز"
+      },
+      {
+        "es": "süt",
+        "ar": "حليب"
+      },
+      {
+        "es": "çay",
+        "ar": "شاي"
+      },
+      {
+        "es": "kahve",
+        "ar": "قهوة"
+      },
+      {
+        "es": "peynir",
+        "ar": "جبن"
+      },
+      {
+        "es": "elma",
+        "ar": "تفاحة"
+      },
+      {
+        "es": "çorba",
+        "ar": "حساء"
+      },
+      {
+        "es": "pirinç",
+        "ar": "أرز"
+      },
+      {
+        "es": "yumurta",
+        "ar": "بيضة"
+      },
+      {
+        "es": "gömlek",
+        "ar": "قميص"
+      },
+      {
+        "es": "pantolon",
+        "ar": "بنطال"
+      },
+      {
+        "es": "elbise",
+        "ar": "فستان"
+      },
+      {
+        "es": "ceket",
+        "ar": "سترة"
+      },
+      {
+        "es": "ayakkabı",
+        "ar": "حذاء"
+      },
+      {
+        "es": "şapka",
+        "ar": "قبعة"
+      },
+      {
+        "es": "çanta",
+        "ar": "حقيبة"
+      },
+      {
+        "es": "çorap",
+        "ar": "جوارب"
+      },
+      {
+        "es": "etek",
+        "ar": "تنورة"
+      },
+      {
+        "es": "mont",
+        "ar": "معطف قصير"
+      },
+      {
+        "es": "sokak",
+        "ar": "شارع"
+      },
+      {
+        "es": "şehir",
+        "ar": "مدينة"
+      },
+      {
+        "es": "market",
+        "ar": "متجر"
+      },
+      {
+        "es": "okul",
+        "ar": "مدرسة"
+      },
+      {
+        "es": "banka",
+        "ar": "بنك"
+      },
+      {
+        "es": "eczane",
+        "ar": "صيدلية"
+      },
+      {
+        "es": "park",
+        "ar": "حديقة عامة"
+      },
+      {
+        "es": "metro",
+        "ar": "مترو"
+      },
+      {
+        "es": "otobüs",
+        "ar": "حافلة"
+      },
+      {
+        "es": "taksi",
+        "ar": "سيارة أجرة"
+      },
+      {
+        "es": "bugün",
+        "ar": "اليوم"
+      },
+      {
+        "es": "yarın",
+        "ar": "غداً"
+      },
+      {
+        "es": "dün",
+        "ar": "أمس"
+      },
+      {
+        "es": "sabah",
+        "ar": "صباح"
+      },
+      {
+        "es": "akşam",
+        "ar": "مساء"
+      },
+      {
+        "es": "gün",
+        "ar": "يوم"
+      },
+      {
+        "es": "gece",
+        "ar": "ليل"
+      },
+      {
+        "es": "saat",
+        "ar": "ساعة"
+      },
+      {
+        "es": "hafta",
+        "ar": "أسبوع"
+      },
+      {
+        "es": "ay",
+        "ar": "شهر"
+      },
+      {
+        "es": "gelmek",
+        "ar": "يأتي"
+      },
+      {
+        "es": "gitmek",
+        "ar": "يذهب"
+      },
+      {
+        "es": "okumak",
+        "ar": "يقرأ"
+      },
+      {
+        "es": "yazmak",
+        "ar": "يكتب"
+      },
+      {
+        "es": "konuşmak",
+        "ar": "يتحدث"
+      },
+      {
+        "es": "dinlemek",
+        "ar": "يستمع"
+      },
+      {
+        "es": "yemek",
+        "ar": "يأكل"
+      },
+      {
+        "es": "içmek",
+        "ar": "يشرب"
+      },
+      {
+        "es": "uyumak",
+        "ar": "ينام"
+      },
+      {
+        "es": "çalışmak",
+        "ar": "يعمل"
+      },
+      {
+        "es": "büyük",
+        "ar": "كبير"
+      },
+      {
+        "es": "küçük",
+        "ar": "صغير"
+      },
+      {
+        "es": "yeni",
+        "ar": "جديد"
+      },
+      {
+        "es": "eski",
+        "ar": "قديم"
+      },
+      {
+        "es": "güzel",
+        "ar": "جميل"
+      },
+      {
+        "es": "iyi",
+        "ar": "جيد"
+      },
+      {
+        "es": "kötü",
+        "ar": "سيئ"
+      },
+      {
+        "es": "pahalı",
+        "ar": "غالٍ"
+      },
+      {
+        "es": "ucuz",
+        "ar": "رخيص"
+      },
+      {
+        "es": "soğuk",
+        "ar": "بارد"
+      },
+      {
+        "es": "beyaz",
+        "ar": "أبيض"
+      },
+      {
+        "es": "siyah",
+        "ar": "أسود"
+      },
+      {
+        "es": "kırmızı",
+        "ar": "أحمر"
+      },
+      {
+        "es": "mavi",
+        "ar": "أزرق"
+      },
+      {
+        "es": "yeşil",
+        "ar": "أخضر"
+      },
+      {
+        "es": "bir",
+        "ar": "واحد"
+      },
+      {
+        "es": "iki",
+        "ar": "اثنان"
+      },
+      {
+        "es": "üç",
+        "ar": "ثلاثة"
+      },
+      {
+        "es": "dört",
+        "ar": "أربعة"
+      },
+      {
+        "es": "beş",
+        "ar": "خمسة"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التحيات",
+        "cue": "merhaba",
+        "ar": "مرحباً",
+        "prompt": "Yeni bir arkadaşına selam ver."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "günaydın",
+        "ar": "صباح الخير",
+        "prompt": "Sabah komşuna nasıl selam verirsin?"
+      },
+      {
+        "topic": "التحيات",
+        "cue": "iyi akşamlar",
+        "ar": "مساء الخير",
+        "prompt": "Akşam bir dükkâna giriyorsun. Nasıl selam verirsin?"
+      },
+      {
+        "topic": "التحيات",
+        "cue": "hoşça kal",
+        "ar": "وداعاً",
+        "prompt": "Bir arkadaşından ayrılırken ne dersin?"
+      },
+      {
+        "topic": "التحيات",
+        "cue": "teşekkürler",
+        "ar": "شكراً",
+        "prompt": "Bir arkadaşın sana yardım etti. Ona teşekkür et."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "lütfen",
+        "ar": "من فضلك",
+        "prompt": "Bir bardak su iste. Kibar bir ifade kullan."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "evet",
+        "ar": "نعم",
+        "prompt": "Bir daveti kabul etmek için kısa bir cevap ver."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "hayır",
+        "ar": "لا",
+        "prompt": "Bir teklifi kibarca reddet."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "ad",
+        "ar": "اسم",
+        "prompt": "Kendini tanıt ve adını söyle."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "soyadı",
+        "ar": "اسم العائلة",
+        "prompt": "Birine soyadını sor."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "anne",
+        "ar": "أم",
+        "prompt": "«anne» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "baba",
+        "ar": "أب",
+        "prompt": "«baba» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "kardeş",
+        "ar": "أخ أو أخت",
+        "prompt": "«kardeş» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "abla",
+        "ar": "أخت كبرى",
+        "prompt": "«abla» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "ağabey",
+        "ar": "أخ أكبر",
+        "prompt": "«ağabey» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "çocuk",
+        "ar": "طفل",
+        "prompt": "«çocuk» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "aile",
+        "ar": "عائلة",
+        "prompt": "«aile» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "dede",
+        "ar": "جد",
+        "prompt": "«dede» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "nine",
+        "ar": "جدة",
+        "prompt": "«nine» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "العائلة",
+        "cue": "arkadaş",
+        "ar": "صديق",
+        "prompt": "«arkadaş» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "ev",
+        "ar": "منزل",
+        "prompt": "«ev» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "oda",
+        "ar": "غرفة",
+        "prompt": "«oda» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "mutfak",
+        "ar": "مطبخ",
+        "prompt": "«mutfak» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "kapı",
+        "ar": "باب",
+        "prompt": "«kapı» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "pencere",
+        "ar": "نافذة",
+        "prompt": "«pencere» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "masa",
+        "ar": "طاولة",
+        "prompt": "«masa» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "sandalye",
+        "ar": "كرسي",
+        "prompt": "«sandalye» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "yatak",
+        "ar": "سرير",
+        "prompt": "«yatak» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "anahtar",
+        "ar": "مفتاح",
+        "prompt": "«anahtar» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "lamba",
+        "ar": "مصباح",
+        "prompt": "«lamba» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "su",
+        "ar": "ماء",
+        "prompt": "«su» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "ekmek",
+        "ar": "خبز",
+        "prompt": "«ekmek» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "süt",
+        "ar": "حليب",
+        "prompt": "«süt» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "çay",
+        "ar": "شاي",
+        "prompt": "«çay» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "kahve",
+        "ar": "قهوة",
+        "prompt": "«kahve» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "peynir",
+        "ar": "جبن",
+        "prompt": "«peynir» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "elma",
+        "ar": "تفاحة",
+        "prompt": "«elma» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "çorba",
+        "ar": "حساء",
+        "prompt": "«çorba» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "pirinç",
+        "ar": "أرز",
+        "prompt": "«pirinç» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "yumurta",
+        "ar": "بيضة",
+        "prompt": "«yumurta» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "gömlek",
+        "ar": "قميص",
+        "prompt": "«gömlek» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "pantolon",
+        "ar": "بنطال",
+        "prompt": "«pantolon» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "elbise",
+        "ar": "فستان",
+        "prompt": "«elbise» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "ceket",
+        "ar": "سترة",
+        "prompt": "«ceket» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "ayakkabı",
+        "ar": "حذاء",
+        "prompt": "«ayakkabı» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "şapka",
+        "ar": "قبعة",
+        "prompt": "«şapka» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "çanta",
+        "ar": "حقيبة",
+        "prompt": "«çanta» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "çorap",
+        "ar": "جوارب",
+        "prompt": "«çorap» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "etek",
+        "ar": "تنورة",
+        "prompt": "«etek» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "mont",
+        "ar": "معطف قصير",
+        "prompt": "«mont» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "sokak",
+        "ar": "شارع",
+        "prompt": "«sokak» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "şehir",
+        "ar": "مدينة",
+        "prompt": "«şehir» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "market",
+        "ar": "متجر",
+        "prompt": "«market» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "okul",
+        "ar": "مدرسة",
+        "prompt": "«okul» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "banka",
+        "ar": "بنك",
+        "prompt": "«banka» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "eczane",
+        "ar": "صيدلية",
+        "prompt": "«eczane» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "park",
+        "ar": "حديقة عامة",
+        "prompt": "«park» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "metro",
+        "ar": "مترو",
+        "prompt": "«metro» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "otobüs",
+        "ar": "حافلة",
+        "prompt": "«otobüs» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "taksi",
+        "ar": "سيارة أجرة",
+        "prompt": "«taksi» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "bugün",
+        "ar": "اليوم",
+        "prompt": "«bugün» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "yarın",
+        "ar": "غداً",
+        "prompt": "«yarın» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "dün",
+        "ar": "أمس",
+        "prompt": "«dün» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "sabah",
+        "ar": "صباح",
+        "prompt": "«sabah» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "akşam",
+        "ar": "مساء",
+        "prompt": "«akşam» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "gün",
+        "ar": "يوم",
+        "prompt": "«gün» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "gece",
+        "ar": "ليل",
+        "prompt": "«gece» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "saat",
+        "ar": "ساعة",
+        "prompt": "«saat» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "hafta",
+        "ar": "أسبوع",
+        "prompt": "«hafta» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "ay",
+        "ar": "شهر",
+        "prompt": "«ay» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "gelmek",
+        "ar": "يأتي",
+        "prompt": "«gelmek» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "gitmek",
+        "ar": "يذهب",
+        "prompt": "«gitmek» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "okumak",
+        "ar": "يقرأ",
+        "prompt": "«okumak» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "yazmak",
+        "ar": "يكتب",
+        "prompt": "«yazmak» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "konuşmak",
+        "ar": "يتحدث",
+        "prompt": "«konuşmak» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "dinlemek",
+        "ar": "يستمع",
+        "prompt": "«dinlemek» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "yemek",
+        "ar": "يأكل",
+        "prompt": "«yemek» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "içmek",
+        "ar": "يشرب",
+        "prompt": "«içmek» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "uyumak",
+        "ar": "ينام",
+        "prompt": "«uyumak» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "çalışmak",
+        "ar": "يعمل",
+        "prompt": "«çalışmak» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "büyük",
+        "ar": "كبير",
+        "prompt": "«büyük» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "küçük",
+        "ar": "صغير",
+        "prompt": "«küçük» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "yeni",
+        "ar": "جديد",
+        "prompt": "«yeni» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "eski",
+        "ar": "قديم",
+        "prompt": "«eski» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "güzel",
+        "ar": "جميل",
+        "prompt": "«güzel» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "iyi",
+        "ar": "جيد",
+        "prompt": "«iyi» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "kötü",
+        "ar": "سيئ",
+        "prompt": "«kötü» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "pahalı",
+        "ar": "غالٍ",
+        "prompt": "«pahalı» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "ucuz",
+        "ar": "رخيص",
+        "prompt": "«ucuz» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "soğuk",
+        "ar": "بارد",
+        "prompt": "«soğuk» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "beyaz",
+        "ar": "أبيض",
+        "prompt": "«beyaz» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "siyah",
+        "ar": "أسود",
+        "prompt": "«siyah» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "kırmızı",
+        "ar": "أحمر",
+        "prompt": "«kırmızı» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "mavi",
+        "ar": "أزرق",
+        "prompt": "«mavi» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "yeşil",
+        "ar": "أخضر",
+        "prompt": "«yeşil» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "bir",
+        "ar": "واحد",
+        "prompt": "«bir» ifadesini kullanarak kısa bir konuşma başlat."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "iki",
+        "ar": "اثنان",
+        "prompt": "«iki» ifadesini kullanarak kısa bir cümle söyle."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "üç",
+        "ar": "ثلاثة",
+        "prompt": "«üç» kelimesiyle ilgili basit bir soru sor."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "dört",
+        "ar": "أربعة",
+        "prompt": "«dört» kelimesini içeren kısa bir cevap ver."
+      },
+      {
+        "topic": "الألوان والأرقام",
+        "cue": "beş",
+        "ar": "خمسة",
+        "prompt": "«beş» kelimesini kullanarak kendinle ilgili bir şey söyle."
+      }
+    ]
+  },
+  "A2": {
+    "vocab": [
+      {
+        "es": "bilet",
+        "ar": "تذكرة"
+      },
+      {
+        "es": "yolculuk",
+        "ar": "رحلة"
+      },
+      {
+        "es": "havalimanı",
+        "ar": "مطار"
+      },
+      {
+        "es": "valiz",
+        "ar": "حقيبة سفر"
+      },
+      {
+        "es": "pasaport",
+        "ar": "جواز سفر"
+      },
+      {
+        "es": "uçuş",
+        "ar": "رحلة جوية"
+      },
+      {
+        "es": "peron",
+        "ar": "رصيف محطة"
+      },
+      {
+        "es": "tren",
+        "ar": "قطار"
+      },
+      {
+        "es": "durak",
+        "ar": "موقف"
+      },
+      {
+        "es": "iskele",
+        "ar": "رصيف بحري"
+      },
+      {
+        "es": "rezervasyon",
+        "ar": "حجز"
+      },
+      {
+        "es": "otel",
+        "ar": "فندق"
+      },
+      {
+        "es": "resepsiyon",
+        "ar": "استقبال"
+      },
+      {
+        "es": "asansör",
+        "ar": "مصعد"
+      },
+      {
+        "es": "havlu",
+        "ar": "منشفة"
+      },
+      {
+        "es": "duş",
+        "ar": "دش"
+      },
+      {
+        "es": "kahvaltı",
+        "ar": "إفطار"
+      },
+      {
+        "es": "kat",
+        "ar": "طابق"
+      },
+      {
+        "es": "manzara",
+        "ar": "إطلالة"
+      },
+      {
+        "es": "konaklama",
+        "ar": "إقامة"
+      },
+      {
+        "es": "doktor",
+        "ar": "طبيب"
+      },
+      {
+        "es": "hasta",
+        "ar": "مريض"
+      },
+      {
+        "es": "ateş",
+        "ar": "حمى"
+      },
+      {
+        "es": "öksürük",
+        "ar": "سعال"
+      },
+      {
+        "es": "boğaz",
+        "ar": "حلق"
+      },
+      {
+        "es": "ağrı",
+        "ar": "ألم"
+      },
+      {
+        "es": "ilaç",
+        "ar": "دواء"
+      },
+      {
+        "es": "randevu",
+        "ar": "موعد"
+      },
+      {
+        "es": "muayene",
+        "ar": "فحص"
+      },
+      {
+        "es": "dinlenmek",
+        "ar": "يستريح"
+      },
+      {
+        "es": "fiyat",
+        "ar": "سعر"
+      },
+      {
+        "es": "indirim",
+        "ar": "خصم"
+      },
+      {
+        "es": "beden",
+        "ar": "مقاس"
+      },
+      {
+        "es": "kasa",
+        "ar": "صندوق الدفع"
+      },
+      {
+        "es": "fiş",
+        "ar": "إيصال"
+      },
+      {
+        "es": "nakit",
+        "ar": "نقد"
+      },
+      {
+        "es": "bozuk para",
+        "ar": "فكة"
+      },
+      {
+        "es": "denemek",
+        "ar": "يجرب"
+      },
+      {
+        "es": "değiştirmek",
+        "ar": "يستبدل"
+      },
+      {
+        "es": "alışveriş",
+        "ar": "تسوق"
+      },
+      {
+        "es": "menü",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "es": "garson",
+        "ar": "نادل"
+      },
+      {
+        "es": "sipariş",
+        "ar": "طلب"
+      },
+      {
+        "es": "hesap",
+        "ar": "فاتورة"
+      },
+      {
+        "es": "salata",
+        "ar": "سلطة"
+      },
+      {
+        "es": "tatlı",
+        "ar": "حلوى"
+      },
+      {
+        "es": "sebze",
+        "ar": "خضروات"
+      },
+      {
+        "es": "et",
+        "ar": "لحم"
+      },
+      {
+        "es": "balık",
+        "ar": "سمك"
+      },
+      {
+        "es": "baharat",
+        "ar": "توابل"
+      },
+      {
+        "es": "hava",
+        "ar": "طقس"
+      },
+      {
+        "es": "yağmur",
+        "ar": "مطر"
+      },
+      {
+        "es": "kar",
+        "ar": "ثلج"
+      },
+      {
+        "es": "rüzgâr",
+        "ar": "رياح"
+      },
+      {
+        "es": "güneş",
+        "ar": "شمس"
+      },
+      {
+        "es": "bulut",
+        "ar": "سحابة"
+      },
+      {
+        "es": "sıcaklık",
+        "ar": "درجة حرارة"
+      },
+      {
+        "es": "mevsim",
+        "ar": "فصل"
+      },
+      {
+        "es": "şemsiye",
+        "ar": "مظلة"
+      },
+      {
+        "es": "ılık",
+        "ar": "فاتر"
+      },
+      {
+        "es": "yürüyüş",
+        "ar": "مشي"
+      },
+      {
+        "es": "sinema",
+        "ar": "سينما"
+      },
+      {
+        "es": "tiyatro",
+        "ar": "مسرح"
+      },
+      {
+        "es": "müze",
+        "ar": "متحف"
+      },
+      {
+        "es": "konser",
+        "ar": "حفل موسيقي"
+      },
+      {
+        "es": "yüzmek",
+        "ar": "يسبح"
+      },
+      {
+        "es": "bisiklet",
+        "ar": "دراجة"
+      },
+      {
+        "es": "fotoğraf",
+        "ar": "صورة"
+      },
+      {
+        "es": "oyun",
+        "ar": "لعبة"
+      },
+      {
+        "es": "tatil",
+        "ar": "عطلة"
+      },
+      {
+        "es": "temizlik",
+        "ar": "تنظيف"
+      },
+      {
+        "es": "çamaşır",
+        "ar": "غسيل"
+      },
+      {
+        "es": "alışkanlık",
+        "ar": "عادة"
+      },
+      {
+        "es": "hazırlanmak",
+        "ar": "يستعد"
+      },
+      {
+        "es": "uyanmak",
+        "ar": "يستيقظ"
+      },
+      {
+        "es": "buluşmak",
+        "ar": "يلتقي"
+      },
+      {
+        "es": "beklemek",
+        "ar": "ينتظر"
+      },
+      {
+        "es": "unutmak",
+        "ar": "ينسى"
+      },
+      {
+        "es": "hatırlamak",
+        "ar": "يتذكر"
+      },
+      {
+        "es": "taşınmak",
+        "ar": "ينتقل للسكن"
+      },
+      {
+        "es": "köşe",
+        "ar": "ناصية"
+      },
+      {
+        "es": "kavşak",
+        "ar": "تقاطع"
+      },
+      {
+        "es": "köprü",
+        "ar": "جسر"
+      },
+      {
+        "es": "sağ",
+        "ar": "يمين"
+      },
+      {
+        "es": "sol",
+        "ar": "يسار"
+      },
+      {
+        "es": "karşı",
+        "ar": "مقابل"
+      },
+      {
+        "es": "yakın",
+        "ar": "قريب"
+      },
+      {
+        "es": "uzak",
+        "ar": "بعيد"
+      },
+      {
+        "es": "düz",
+        "ar": "مستقيم"
+      },
+      {
+        "es": "adres",
+        "ar": "عنوان"
+      },
+      {
+        "es": "mesaj",
+        "ar": "رسالة"
+      },
+      {
+        "es": "telefon",
+        "ar": "هاتف"
+      },
+      {
+        "es": "numara",
+        "ar": "رقم"
+      },
+      {
+        "es": "davet",
+        "ar": "دعوة"
+      },
+      {
+        "es": "cevap",
+        "ar": "إجابة"
+      },
+      {
+        "es": "soru",
+        "ar": "سؤال"
+      },
+      {
+        "es": "yardım",
+        "ar": "مساعدة"
+      },
+      {
+        "es": "özür",
+        "ar": "اعتذار"
+      },
+      {
+        "es": "izin",
+        "ar": "إذن"
+      },
+      {
+        "es": "haber",
+        "ar": "خبر"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "السفر",
+        "cue": "bilet",
+        "ar": "تذكرة",
+        "prompt": "«bilet» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "السفر",
+        "cue": "yolculuk",
+        "ar": "رحلة",
+        "prompt": "«yolculuk» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "السفر",
+        "cue": "havalimanı",
+        "ar": "مطار",
+        "prompt": "«havalimanı» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "السفر",
+        "cue": "valiz",
+        "ar": "حقيبة سفر",
+        "prompt": "«valiz» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "السفر",
+        "cue": "pasaport",
+        "ar": "جواز سفر",
+        "prompt": "«pasaport» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "السفر",
+        "cue": "uçuş",
+        "ar": "رحلة جوية",
+        "prompt": "«uçuş» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "السفر",
+        "cue": "peron",
+        "ar": "رصيف محطة",
+        "prompt": "«peron» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "السفر",
+        "cue": "tren",
+        "ar": "قطار",
+        "prompt": "«tren» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "السفر",
+        "cue": "durak",
+        "ar": "موقف",
+        "prompt": "«durak» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "السفر",
+        "cue": "iskele",
+        "ar": "رصيف بحري",
+        "prompt": "«iskele» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "rezervasyon",
+        "ar": "حجز",
+        "prompt": "«rezervasyon» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "otel",
+        "ar": "فندق",
+        "prompt": "«otel» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "resepsiyon",
+        "ar": "استقبال",
+        "prompt": "«resepsiyon» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "asansör",
+        "ar": "مصعد",
+        "prompt": "«asansör» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "havlu",
+        "ar": "منشفة",
+        "prompt": "«havlu» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "duş",
+        "ar": "دش",
+        "prompt": "«duş» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "kahvaltı",
+        "ar": "إفطار",
+        "prompt": "«kahvaltı» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "kat",
+        "ar": "طابق",
+        "prompt": "«kat» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "manzara",
+        "ar": "إطلالة",
+        "prompt": "«manzara» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "konaklama",
+        "ar": "إقامة",
+        "prompt": "«konaklama» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "doktor",
+        "ar": "طبيب",
+        "prompt": "«doktor» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "hasta",
+        "ar": "مريض",
+        "prompt": "«hasta» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "ateş",
+        "ar": "حمى",
+        "prompt": "«ateş» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "öksürük",
+        "ar": "سعال",
+        "prompt": "«öksürük» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "boğaz",
+        "ar": "حلق",
+        "prompt": "«boğaz» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "ağrı",
+        "ar": "ألم",
+        "prompt": "«ağrı» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "ilaç",
+        "ar": "دواء",
+        "prompt": "«ilaç» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "randevu",
+        "ar": "موعد",
+        "prompt": "«randevu» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "muayene",
+        "ar": "فحص",
+        "prompt": "«muayene» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "dinlenmek",
+        "ar": "يستريح",
+        "prompt": "«dinlenmek» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "fiyat",
+        "ar": "سعر",
+        "prompt": "«fiyat» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "indirim",
+        "ar": "خصم",
+        "prompt": "«indirim» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "beden",
+        "ar": "مقاس",
+        "prompt": "«beden» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "kasa",
+        "ar": "صندوق الدفع",
+        "prompt": "«kasa» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "fiş",
+        "ar": "إيصال",
+        "prompt": "«fiş» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "nakit",
+        "ar": "نقد",
+        "prompt": "«nakit» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "bozuk para",
+        "ar": "فكة",
+        "prompt": "«bozuk para» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "denemek",
+        "ar": "يجرب",
+        "prompt": "«denemek» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "değiştirmek",
+        "ar": "يستبدل",
+        "prompt": "«değiştirmek» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "alışveriş",
+        "ar": "تسوق",
+        "prompt": "«alışveriş» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "menü",
+        "ar": "قائمة الطعام",
+        "prompt": "«menü» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "garson",
+        "ar": "نادل",
+        "prompt": "«garson» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "sipariş",
+        "ar": "طلب",
+        "prompt": "«sipariş» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "hesap",
+        "ar": "فاتورة",
+        "prompt": "«hesap» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "salata",
+        "ar": "سلطة",
+        "prompt": "«salata» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "tatlı",
+        "ar": "حلوى",
+        "prompt": "«tatlı» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "sebze",
+        "ar": "خضروات",
+        "prompt": "«sebze» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "et",
+        "ar": "لحم",
+        "prompt": "«et» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "balık",
+        "ar": "سمك",
+        "prompt": "«balık» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "baharat",
+        "ar": "توابل",
+        "prompt": "«baharat» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "hava",
+        "ar": "طقس",
+        "prompt": "«hava» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "yağmur",
+        "ar": "مطر",
+        "prompt": "«yağmur» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "kar",
+        "ar": "ثلج",
+        "prompt": "«kar» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "rüzgâr",
+        "ar": "رياح",
+        "prompt": "«rüzgâr» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "güneş",
+        "ar": "شمس",
+        "prompt": "«güneş» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "bulut",
+        "ar": "سحابة",
+        "prompt": "«bulut» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "sıcaklık",
+        "ar": "درجة حرارة",
+        "prompt": "«sıcaklık» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "mevsim",
+        "ar": "فصل",
+        "prompt": "«mevsim» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "şemsiye",
+        "ar": "مظلة",
+        "prompt": "«şemsiye» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "ılık",
+        "ar": "فاتر",
+        "prompt": "«ılık» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "yürüyüş",
+        "ar": "مشي",
+        "prompt": "«yürüyüş» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "sinema",
+        "ar": "سينما",
+        "prompt": "«sinema» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "tiyatro",
+        "ar": "مسرح",
+        "prompt": "«tiyatro» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "müze",
+        "ar": "متحف",
+        "prompt": "«müze» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "konser",
+        "ar": "حفل موسيقي",
+        "prompt": "«konser» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "yüzmek",
+        "ar": "يسبح",
+        "prompt": "«yüzmek» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "bisiklet",
+        "ar": "دراجة",
+        "prompt": "«bisiklet» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "fotoğraf",
+        "ar": "صورة",
+        "prompt": "«fotoğraf» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "oyun",
+        "ar": "لعبة",
+        "prompt": "«oyun» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الأنشطة",
+        "cue": "tatil",
+        "ar": "عطلة",
+        "prompt": "«tatil» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "temizlik",
+        "ar": "تنظيف",
+        "prompt": "«temizlik» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "çamaşır",
+        "ar": "غسيل",
+        "prompt": "«çamaşır» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "alışkanlık",
+        "ar": "عادة",
+        "prompt": "«alışkanlık» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "hazırlanmak",
+        "ar": "يستعد",
+        "prompt": "«hazırlanmak» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "uyanmak",
+        "ar": "يستيقظ",
+        "prompt": "«uyanmak» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "buluşmak",
+        "ar": "يلتقي",
+        "prompt": "«buluşmak» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "beklemek",
+        "ar": "ينتظر",
+        "prompt": "«beklemek» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "unutmak",
+        "ar": "ينسى",
+        "prompt": "«unutmak» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "hatırlamak",
+        "ar": "يتذكر",
+        "prompt": "«hatırlamak» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الحياة اليومية",
+        "cue": "taşınmak",
+        "ar": "ينتقل للسكن",
+        "prompt": "«taşınmak» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "köşe",
+        "ar": "ناصية",
+        "prompt": "«köşe» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "kavşak",
+        "ar": "تقاطع",
+        "prompt": "«kavşak» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "köprü",
+        "ar": "جسر",
+        "prompt": "«köprü» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "sağ",
+        "ar": "يمين",
+        "prompt": "«sağ» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "sol",
+        "ar": "يسار",
+        "prompt": "«sol» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "karşı",
+        "ar": "مقابل",
+        "prompt": "«karşı» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "yakın",
+        "ar": "قريب",
+        "prompt": "«yakın» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "uzak",
+        "ar": "بعيد",
+        "prompt": "«uzak» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "düz",
+        "ar": "مستقيم",
+        "prompt": "«düz» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "الاتجاهات",
+        "cue": "adres",
+        "ar": "عنوان",
+        "prompt": "«adres» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "mesaj",
+        "ar": "رسالة",
+        "prompt": "«mesaj» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "telefon",
+        "ar": "هاتف",
+        "prompt": "«telefon» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "numara",
+        "ar": "رقم",
+        "prompt": "«numara» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "davet",
+        "ar": "دعوة",
+        "prompt": "«davet» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "cevap",
+        "ar": "إجابة",
+        "prompt": "«cevap» kelimesini kullanarak bir planını açıkla."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "soru",
+        "ar": "سؤال",
+        "prompt": "«soru» ile ilgili bir durum düşün ve nasıl davranacağını söyle."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "yardım",
+        "ar": "مساعدة",
+        "prompt": "«yardım» konusuyla ilgili bir ihtiyacını anlat."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "özür",
+        "ar": "اعتذار",
+        "prompt": "«özür» hakkında bir arkadaşına iki soru sor."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "izin",
+        "ar": "إذن",
+        "prompt": "«izin» kelimesini kullanarak geçmişteki bir olayı anlat."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "haber",
+        "ar": "خبر",
+        "prompt": "«haber» kelimesini kullanarak bir planını açıkla."
+      }
+    ]
+  },
+  "B1": {
+    "vocab": [
+      {
+        "es": "başvuru",
+        "ar": "طلب تقديم"
+      },
+      {
+        "es": "özgeçmiş",
+        "ar": "سيرة ذاتية"
+      },
+      {
+        "es": "mülakat",
+        "ar": "مقابلة عمل"
+      },
+      {
+        "es": "deneyim",
+        "ar": "خبرة"
+      },
+      {
+        "es": "beceri",
+        "ar": "مهارة"
+      },
+      {
+        "es": "maaş",
+        "ar": "راتب"
+      },
+      {
+        "es": "görev",
+        "ar": "مهمة"
+      },
+      {
+        "es": "toplantı",
+        "ar": "اجتماع"
+      },
+      {
+        "es": "meslek",
+        "ar": "مهنة"
+      },
+      {
+        "es": "işveren",
+        "ar": "صاحب عمل"
+      },
+      {
+        "es": "ders",
+        "ar": "درس"
+      },
+      {
+        "es": "sınav",
+        "ar": "امتحان"
+      },
+      {
+        "es": "başarı",
+        "ar": "نجاح"
+      },
+      {
+        "es": "ödev",
+        "ar": "واجب"
+      },
+      {
+        "es": "araştırma",
+        "ar": "بحث"
+      },
+      {
+        "es": "öğrenim",
+        "ar": "تعليم"
+      },
+      {
+        "es": "kaynak",
+        "ar": "مصدر"
+      },
+      {
+        "es": "not",
+        "ar": "درجة أو ملاحظة"
+      },
+      {
+        "es": "konu",
+        "ar": "موضوع"
+      },
+      {
+        "es": "mezuniyet",
+        "ar": "تخرج"
+      },
+      {
+        "es": "anı",
+        "ar": "ذكرى"
+      },
+      {
+        "es": "macera",
+        "ar": "مغامرة"
+      },
+      {
+        "es": "keşif",
+        "ar": "اكتشاف"
+      },
+      {
+        "es": "karar",
+        "ar": "قرار"
+      },
+      {
+        "es": "hedef",
+        "ar": "هدف"
+      },
+      {
+        "es": "fırsat",
+        "ar": "فرصة"
+      },
+      {
+        "es": "değişim",
+        "ar": "تغيير"
+      },
+      {
+        "es": "başlangıç",
+        "ar": "بداية"
+      },
+      {
+        "es": "sonuç",
+        "ar": "نتيجة"
+      },
+      {
+        "es": "gelişim",
+        "ar": "تطور"
+      },
+      {
+        "es": "güven",
+        "ar": "ثقة"
+      },
+      {
+        "es": "destek",
+        "ar": "دعم"
+      },
+      {
+        "es": "saygı",
+        "ar": "احترام"
+      },
+      {
+        "es": "anlaşma",
+        "ar": "اتفاق"
+      },
+      {
+        "es": "tartışma",
+        "ar": "نقاش"
+      },
+      {
+        "es": "kıskançlık",
+        "ar": "غيرة"
+      },
+      {
+        "es": "samimiyet",
+        "ar": "ألفة"
+      },
+      {
+        "es": "iletişim",
+        "ar": "تواصل"
+      },
+      {
+        "es": "komşu",
+        "ar": "جار"
+      },
+      {
+        "es": "misafir",
+        "ar": "ضيف"
+      },
+      {
+        "es": "şikâyet",
+        "ar": "شكوى"
+      },
+      {
+        "es": "çözüm",
+        "ar": "حل"
+      },
+      {
+        "es": "sorun",
+        "ar": "مشكلة"
+      },
+      {
+        "es": "arıza",
+        "ar": "عطل"
+      },
+      {
+        "es": "iade",
+        "ar": "إرجاع"
+      },
+      {
+        "es": "garanti",
+        "ar": "ضمان"
+      },
+      {
+        "es": "gecikme",
+        "ar": "تأخير"
+      },
+      {
+        "es": "yanlışlık",
+        "ar": "خطأ"
+      },
+      {
+        "es": "talep",
+        "ar": "طلب"
+      },
+      {
+        "es": "öneri",
+        "ar": "اقتراح"
+      },
+      {
+        "es": "bütçe",
+        "ar": "ميزانية"
+      },
+      {
+        "es": "gelir",
+        "ar": "دخل"
+      },
+      {
+        "es": "gider",
+        "ar": "مصروف"
+      },
+      {
+        "es": "tasarruf",
+        "ar": "ادخار"
+      },
+      {
+        "es": "borç",
+        "ar": "دين"
+      },
+      {
+        "es": "ödeme",
+        "ar": "دفع"
+      },
+      {
+        "es": "harcama",
+        "ar": "إنفاق"
+      },
+      {
+        "es": "kredi",
+        "ar": "قرض"
+      },
+      {
+        "es": "kiralamak",
+        "ar": "يستأجر"
+      },
+      {
+        "es": "birikim",
+        "ar": "مدخرات"
+      },
+      {
+        "es": "uygulama",
+        "ar": "تطبيق"
+      },
+      {
+        "es": "şifre",
+        "ar": "كلمة مرور"
+      },
+      {
+        "es": "ekran",
+        "ar": "شاشة"
+      },
+      {
+        "es": "dosya",
+        "ar": "ملف"
+      },
+      {
+        "es": "bağlantı",
+        "ar": "اتصال"
+      },
+      {
+        "es": "cihaz",
+        "ar": "جهاز"
+      },
+      {
+        "es": "güncelleme",
+        "ar": "تحديث"
+      },
+      {
+        "es": "veri",
+        "ar": "بيانات"
+      },
+      {
+        "es": "paylaşım",
+        "ar": "مشاركة"
+      },
+      {
+        "es": "erişim",
+        "ar": "وصول"
+      },
+      {
+        "es": "beslenme",
+        "ar": "تغذية"
+      },
+      {
+        "es": "egzersiz",
+        "ar": "تمرين"
+      },
+      {
+        "es": "stres",
+        "ar": "توتر"
+      },
+      {
+        "es": "uyku",
+        "ar": "نوم"
+      },
+      {
+        "es": "tedavi",
+        "ar": "علاج"
+      },
+      {
+        "es": "belirti",
+        "ar": "عرض مرضي"
+      },
+      {
+        "es": "sağlık",
+        "ar": "صحة"
+      },
+      {
+        "es": "denge",
+        "ar": "توازن"
+      },
+      {
+        "es": "enerji",
+        "ar": "طاقة"
+      },
+      {
+        "es": "yorgunluk",
+        "ar": "إرهاق"
+      },
+      {
+        "es": "gönüllü",
+        "ar": "متطوع"
+      },
+      {
+        "es": "etkinlik",
+        "ar": "فعالية"
+      },
+      {
+        "es": "çevre",
+        "ar": "بيئة"
+      },
+      {
+        "es": "mahalle",
+        "ar": "حي"
+      },
+      {
+        "es": "dernek",
+        "ar": "جمعية"
+      },
+      {
+        "es": "gelenek",
+        "ar": "تقليد"
+      },
+      {
+        "es": "festival",
+        "ar": "مهرجان"
+      },
+      {
+        "es": "katılım",
+        "ar": "مشاركة"
+      },
+      {
+        "es": "dayanışma",
+        "ar": "تضامن"
+      },
+      {
+        "es": "yardımlaşma",
+        "ar": "تعاون متبادل"
+      },
+      {
+        "es": "görüş",
+        "ar": "رأي"
+      },
+      {
+        "es": "tercih",
+        "ar": "تفضيل"
+      },
+      {
+        "es": "neden",
+        "ar": "سبب"
+      },
+      {
+        "es": "örnek",
+        "ar": "مثال"
+      },
+      {
+        "es": "avantaj",
+        "ar": "ميزة"
+      },
+      {
+        "es": "dezavantaj",
+        "ar": "عيب"
+      },
+      {
+        "es": "karşılaştırma",
+        "ar": "مقارنة"
+      },
+      {
+        "es": "tavsiye",
+        "ar": "نصيحة"
+      },
+      {
+        "es": "olasılık",
+        "ar": "احتمال"
+      },
+      {
+        "es": "beklenti",
+        "ar": "توقع"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "العمل",
+        "cue": "başvuru",
+        "ar": "طلب تقديم",
+        "prompt": "«başvuru» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "العمل",
+        "cue": "özgeçmiş",
+        "ar": "سيرة ذاتية",
+        "prompt": "«özgeçmiş» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "العمل",
+        "cue": "mülakat",
+        "ar": "مقابلة عمل",
+        "prompt": "«mülakat» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "العمل",
+        "cue": "deneyim",
+        "ar": "خبرة",
+        "prompt": "«deneyim» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "العمل",
+        "cue": "beceri",
+        "ar": "مهارة",
+        "prompt": "«beceri» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "maaş",
+        "ar": "راتب",
+        "prompt": "«maaş» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "العمل",
+        "cue": "görev",
+        "ar": "مهمة",
+        "prompt": "«görev» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "العمل",
+        "cue": "toplantı",
+        "ar": "اجتماع",
+        "prompt": "«toplantı» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "العمل",
+        "cue": "meslek",
+        "ar": "مهنة",
+        "prompt": "«meslek» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "العمل",
+        "cue": "işveren",
+        "ar": "صاحب عمل",
+        "prompt": "«işveren» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "ders",
+        "ar": "درس",
+        "prompt": "«ders» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "sınav",
+        "ar": "امتحان",
+        "prompt": "«sınav» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "başarı",
+        "ar": "نجاح",
+        "prompt": "«başarı» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "ödev",
+        "ar": "واجب",
+        "prompt": "«ödev» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "araştırma",
+        "ar": "بحث",
+        "prompt": "«araştırma» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "öğrenim",
+        "ar": "تعليم",
+        "prompt": "«öğrenim» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "kaynak",
+        "ar": "مصدر",
+        "prompt": "«kaynak» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "not",
+        "ar": "درجة أو ملاحظة",
+        "prompt": "«not» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "konu",
+        "ar": "موضوع",
+        "prompt": "«konu» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "mezuniyet",
+        "ar": "تخرج",
+        "prompt": "«mezuniyet» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "anı",
+        "ar": "ذكرى",
+        "prompt": "«anı» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "macera",
+        "ar": "مغامرة",
+        "prompt": "«macera» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "keşif",
+        "ar": "اكتشاف",
+        "prompt": "«keşif» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "karar",
+        "ar": "قرار",
+        "prompt": "«karar» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "hedef",
+        "ar": "هدف",
+        "prompt": "«hedef» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "fırsat",
+        "ar": "فرصة",
+        "prompt": "«fırsat» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "değişim",
+        "ar": "تغيير",
+        "prompt": "«değişim» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "başlangıç",
+        "ar": "بداية",
+        "prompt": "«başlangıç» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "sonuç",
+        "ar": "نتيجة",
+        "prompt": "«sonuç» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "gelişim",
+        "ar": "تطور",
+        "prompt": "«gelişim» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "güven",
+        "ar": "ثقة",
+        "prompt": "«güven» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "destek",
+        "ar": "دعم",
+        "prompt": "«destek» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "saygı",
+        "ar": "احترام",
+        "prompt": "«saygı» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "anlaşma",
+        "ar": "اتفاق",
+        "prompt": "«anlaşma» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "tartışma",
+        "ar": "نقاش",
+        "prompt": "«tartışma» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "kıskançlık",
+        "ar": "غيرة",
+        "prompt": "«kıskançlık» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "samimiyet",
+        "ar": "ألفة",
+        "prompt": "«samimiyet» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "iletişim",
+        "ar": "تواصل",
+        "prompt": "«iletişim» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "komşu",
+        "ar": "جار",
+        "prompt": "«komşu» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "misafir",
+        "ar": "ضيف",
+        "prompt": "«misafir» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "şikâyet",
+        "ar": "شكوى",
+        "prompt": "«şikâyet» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "çözüm",
+        "ar": "حل",
+        "prompt": "«çözüm» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "sorun",
+        "ar": "مشكلة",
+        "prompt": "«sorun» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "arıza",
+        "ar": "عطل",
+        "prompt": "«arıza» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "iade",
+        "ar": "إرجاع",
+        "prompt": "«iade» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "garanti",
+        "ar": "ضمان",
+        "prompt": "«garanti» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "gecikme",
+        "ar": "تأخير",
+        "prompt": "«gecikme» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "yanlışlık",
+        "ar": "خطأ",
+        "prompt": "«yanlışlık» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "talep",
+        "ar": "طلب",
+        "prompt": "«talep» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "öneri",
+        "ar": "اقتراح",
+        "prompt": "«öneri» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "المال",
+        "cue": "bütçe",
+        "ar": "ميزانية",
+        "prompt": "«bütçe» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "المال",
+        "cue": "gelir",
+        "ar": "دخل",
+        "prompt": "«gelir» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "المال",
+        "cue": "gider",
+        "ar": "مصروف",
+        "prompt": "«gider» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "المال",
+        "cue": "tasarruf",
+        "ar": "ادخار",
+        "prompt": "«tasarruf» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "المال",
+        "cue": "borç",
+        "ar": "دين",
+        "prompt": "«borç» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "المال",
+        "cue": "ödeme",
+        "ar": "دفع",
+        "prompt": "«ödeme» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "المال",
+        "cue": "harcama",
+        "ar": "إنفاق",
+        "prompt": "«harcama» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "المال",
+        "cue": "kredi",
+        "ar": "قرض",
+        "prompt": "«kredi» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "المال",
+        "cue": "kiralamak",
+        "ar": "يستأجر",
+        "prompt": "«kiralamak» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "المال",
+        "cue": "birikim",
+        "ar": "مدخرات",
+        "prompt": "«birikim» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "uygulama",
+        "ar": "تطبيق",
+        "prompt": "«uygulama» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "şifre",
+        "ar": "كلمة مرور",
+        "prompt": "«şifre» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "ekran",
+        "ar": "شاشة",
+        "prompt": "«ekran» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "dosya",
+        "ar": "ملف",
+        "prompt": "«dosya» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "bağlantı",
+        "ar": "اتصال",
+        "prompt": "«bağlantı» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "cihaz",
+        "ar": "جهاز",
+        "prompt": "«cihaz» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "güncelleme",
+        "ar": "تحديث",
+        "prompt": "«güncelleme» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "veri",
+        "ar": "بيانات",
+        "prompt": "«veri» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "paylaşım",
+        "ar": "مشاركة",
+        "prompt": "«paylaşım» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "erişim",
+        "ar": "وصول",
+        "prompt": "«erişim» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "beslenme",
+        "ar": "تغذية",
+        "prompt": "«beslenme» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "egzersiz",
+        "ar": "تمرين",
+        "prompt": "«egzersiz» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "stres",
+        "ar": "توتر",
+        "prompt": "«stres» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "uyku",
+        "ar": "نوم",
+        "prompt": "«uyku» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "tedavi",
+        "ar": "علاج",
+        "prompt": "«tedavi» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "belirti",
+        "ar": "عرض مرضي",
+        "prompt": "«belirti» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "sağlık",
+        "ar": "صحة",
+        "prompt": "«sağlık» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "denge",
+        "ar": "توازن",
+        "prompt": "«denge» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "enerji",
+        "ar": "طاقة",
+        "prompt": "«enerji» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "الصحة ونمط الحياة",
+        "cue": "yorgunluk",
+        "ar": "إرهاق",
+        "prompt": "«yorgunluk» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "gönüllü",
+        "ar": "متطوع",
+        "prompt": "«gönüllü» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "etkinlik",
+        "ar": "فعالية",
+        "prompt": "«etkinlik» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "çevre",
+        "ar": "بيئة",
+        "prompt": "«çevre» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "mahalle",
+        "ar": "حي",
+        "prompt": "«mahalle» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "dernek",
+        "ar": "جمعية",
+        "prompt": "«dernek» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "gelenek",
+        "ar": "تقليد",
+        "prompt": "«gelenek» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "festival",
+        "ar": "مهرجان",
+        "prompt": "«festival» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "katılım",
+        "ar": "مشاركة",
+        "prompt": "«katılım» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "dayanışma",
+        "ar": "تضامن",
+        "prompt": "«dayanışma» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "yardımlaşma",
+        "ar": "تعاون متبادل",
+        "prompt": "«yardımlaşma» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "görüş",
+        "ar": "رأي",
+        "prompt": "«görüş» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "tercih",
+        "ar": "تفضيل",
+        "prompt": "«tercih» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "neden",
+        "ar": "سبب",
+        "prompt": "«neden» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "örnek",
+        "ar": "مثال",
+        "prompt": "«örnek» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "avantaj",
+        "ar": "ميزة",
+        "prompt": "«avantaj» hakkında görüşünü bir örnekle açıkla."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "dezavantaj",
+        "ar": "عيب",
+        "prompt": "«dezavantaj» konusunda iki seçeneği karşılaştır ve tercihini belirt."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "karşılaştırma",
+        "ar": "مقارنة",
+        "prompt": "«karşılaştırma» hakkında kişisel bir deneyim anlat ve bir ayrıntı ekle."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "tavsiye",
+        "ar": "نصيحة",
+        "prompt": "«tavsiye» konusunda bir arkadaşına öneride bulun ve nedenini açıkla."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "olasılık",
+        "ar": "احتمال",
+        "prompt": "«olasılık» ile ilgili bir sorunu tanımla ve çözüm öner."
+      },
+      {
+        "topic": "الآراء",
+        "cue": "beklenti",
+        "ar": "توقع",
+        "prompt": "«beklenti» hakkında görüşünü bir örnekle açıkla."
+      }
+    ]
+  },
+  "B2": {
+    "vocab": [
+      {
+        "es": "sürdürülebilirlik",
+        "ar": "استدامة"
+      },
+      {
+        "es": "iklim",
+        "ar": "مناخ"
+      },
+      {
+        "es": "kuraklık",
+        "ar": "جفاف"
+      },
+      {
+        "es": "atık",
+        "ar": "نفايات"
+      },
+      {
+        "es": "geri dönüşüm",
+        "ar": "إعادة تدوير"
+      },
+      {
+        "es": "yenilenebilir enerji",
+        "ar": "طاقة متجددة"
+      },
+      {
+        "es": "emisyon",
+        "ar": "انبعاث"
+      },
+      {
+        "es": "ekosistem",
+        "ar": "نظام بيئي"
+      },
+      {
+        "es": "tüketim",
+        "ar": "استهلاك"
+      },
+      {
+        "es": "koruma",
+        "ar": "حماية"
+      },
+      {
+        "es": "enflasyon",
+        "ar": "تضخم"
+      },
+      {
+        "es": "yatırım",
+        "ar": "استثمار"
+      },
+      {
+        "es": "istihdam",
+        "ar": "توظيف"
+      },
+      {
+        "es": "rekabet",
+        "ar": "منافسة"
+      },
+      {
+        "es": "üretim",
+        "ar": "إنتاج"
+      },
+      {
+        "es": "verimlilik",
+        "ar": "إنتاجية"
+      },
+      {
+        "es": "piyasa",
+        "ar": "سوق"
+      },
+      {
+        "es": "talep artışı",
+        "ar": "ارتفاع الطلب"
+      },
+      {
+        "es": "ihracat",
+        "ar": "تصدير"
+      },
+      {
+        "es": "ithalat",
+        "ar": "استيراد"
+      },
+      {
+        "es": "manşet",
+        "ar": "عنوان رئيسي"
+      },
+      {
+        "es": "yayın",
+        "ar": "بث"
+      },
+      {
+        "es": "reklam",
+        "ar": "إعلان"
+      },
+      {
+        "es": "izleyici",
+        "ar": "مشاهد"
+      },
+      {
+        "es": "algı",
+        "ar": "إدراك"
+      },
+      {
+        "es": "tarafsızlık",
+        "ar": "حياد"
+      },
+      {
+        "es": "doğrulama",
+        "ar": "تحقق"
+      },
+      {
+        "es": "gündem",
+        "ar": "جدول الاهتمامات"
+      },
+      {
+        "es": "basın",
+        "ar": "صحافة"
+      },
+      {
+        "es": "kamuoyu",
+        "ar": "رأي عام"
+      },
+      {
+        "es": "uzlaşma",
+        "ar": "تسوية"
+      },
+      {
+        "es": "müzakere",
+        "ar": "تفاوض"
+      },
+      {
+        "es": "koşul",
+        "ar": "شرط"
+      },
+      {
+        "es": "teklif",
+        "ar": "عرض"
+      },
+      {
+        "es": "taviz",
+        "ar": "تنازل"
+      },
+      {
+        "es": "taahhüt",
+        "ar": "التزام"
+      },
+      {
+        "es": "yetki",
+        "ar": "صلاحية"
+      },
+      {
+        "es": "gerekçe",
+        "ar": "مبرر"
+      },
+      {
+        "es": "alternatif",
+        "ar": "بديل"
+      },
+      {
+        "es": "öncelik",
+        "ar": "أولوية"
+      },
+      {
+        "es": "yeterlilik",
+        "ar": "كفاءة"
+      },
+      {
+        "es": "uzmanlık",
+        "ar": "تخصص"
+      },
+      {
+        "es": "performans",
+        "ar": "أداء"
+      },
+      {
+        "es": "değerlendirme",
+        "ar": "تقييم"
+      },
+      {
+        "es": "sorumluluk",
+        "ar": "مسؤولية"
+      },
+      {
+        "es": "strateji",
+        "ar": "استراتيجية"
+      },
+      {
+        "es": "motivasyon",
+        "ar": "دافع"
+      },
+      {
+        "es": "liderlik",
+        "ar": "قيادة"
+      },
+      {
+        "es": "iş birliği",
+        "ar": "تعاون"
+      },
+      {
+        "es": "uyum",
+        "ar": "تأقلم"
+      },
+      {
+        "es": "yapay zekâ",
+        "ar": "ذكاء اصطناعي"
+      },
+      {
+        "es": "otomasyon",
+        "ar": "أتمتة"
+      },
+      {
+        "es": "gizlilik",
+        "ar": "خصوصية"
+      },
+      {
+        "es": "algoritma",
+        "ar": "خوارزمية"
+      },
+      {
+        "es": "siber güvenlik",
+        "ar": "أمن سيبراني"
+      },
+      {
+        "es": "dijitalleşme",
+        "ar": "رقمنة"
+      },
+      {
+        "es": "yenilik",
+        "ar": "ابتكار"
+      },
+      {
+        "es": "altyapı",
+        "ar": "بنية تحتية"
+      },
+      {
+        "es": "platform",
+        "ar": "منصة"
+      },
+      {
+        "es": "etkileşim",
+        "ar": "تفاعل"
+      },
+      {
+        "es": "kimlik",
+        "ar": "هوية"
+      },
+      {
+        "es": "çeşitlilik",
+        "ar": "تنوع"
+      },
+      {
+        "es": "önyargı",
+        "ar": "تحيز مسبق"
+      },
+      {
+        "es": "kalıp yargı",
+        "ar": "صورة نمطية"
+      },
+      {
+        "es": "miras",
+        "ar": "تراث"
+      },
+      {
+        "es": "değer",
+        "ar": "قيمة"
+      },
+      {
+        "es": "aidiyet",
+        "ar": "انتماء"
+      },
+      {
+        "es": "kuşak",
+        "ar": "جيل"
+      },
+      {
+        "es": "diyalog",
+        "ar": "حوار"
+      },
+      {
+        "es": "hoşgörü",
+        "ar": "تسامح"
+      },
+      {
+        "es": "hak",
+        "ar": "حق"
+      },
+      {
+        "es": "yasa",
+        "ar": "قانون"
+      },
+      {
+        "es": "adalet",
+        "ar": "عدالة"
+      },
+      {
+        "es": "eşitlik",
+        "ar": "مساواة"
+      },
+      {
+        "es": "özgürlük",
+        "ar": "حرية"
+      },
+      {
+        "es": "yükümlülük",
+        "ar": "التزام قانوني"
+      },
+      {
+        "es": "denetim",
+        "ar": "رقابة"
+      },
+      {
+        "es": "düzenleme",
+        "ar": "تنظيم"
+      },
+      {
+        "es": "ihlal",
+        "ar": "انتهاك"
+      },
+      {
+        "es": "itiraz",
+        "ar": "اعتراض"
+      },
+      {
+        "es": "kanıt",
+        "ar": "دليل"
+      },
+      {
+        "es": "varsayım",
+        "ar": "افتراض"
+      },
+      {
+        "es": "çıkarım",
+        "ar": "استنتاج"
+      },
+      {
+        "es": "tutarlılık",
+        "ar": "اتساق"
+      },
+      {
+        "es": "çelişki",
+        "ar": "تناقض"
+      },
+      {
+        "es": "etken",
+        "ar": "عامل"
+      },
+      {
+        "es": "ölçüt",
+        "ar": "معيار"
+      },
+      {
+        "es": "yaklaşım",
+        "ar": "نهج"
+      },
+      {
+        "es": "kapsam",
+        "ar": "نطاق"
+      },
+      {
+        "es": "etki",
+        "ar": "تأثير"
+      },
+      {
+        "es": "kriz",
+        "ar": "أزمة"
+      },
+      {
+        "es": "risk",
+        "ar": "مخاطرة"
+      },
+      {
+        "es": "önlem",
+        "ar": "إجراء وقائي"
+      },
+      {
+        "es": "belirsizlik",
+        "ar": "عدم يقين"
+      },
+      {
+        "es": "engel",
+        "ar": "عائق"
+      },
+      {
+        "es": "uygulama planı",
+        "ar": "خطة تنفيذ"
+      },
+      {
+        "es": "kaynak yönetimi",
+        "ar": "إدارة الموارد"
+      },
+      {
+        "es": "çözüm odaklılık",
+        "ar": "تركيز على الحلول"
+      },
+      {
+        "es": "esneklik",
+        "ar": "مرونة"
+      },
+      {
+        "es": "dayanıklılık",
+        "ar": "قدرة على الصمود"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البيئة",
+        "cue": "sürdürülebilirlik",
+        "ar": "استدامة",
+        "prompt": "«sürdürülebilirlik» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "iklim",
+        "ar": "مناخ",
+        "prompt": "«iklim» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "kuraklık",
+        "ar": "جفاف",
+        "prompt": "«kuraklık» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "atık",
+        "ar": "نفايات",
+        "prompt": "«atık» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "geri dönüşüm",
+        "ar": "إعادة تدوير",
+        "prompt": "«geri dönüşüm» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "yenilenebilir enerji",
+        "ar": "طاقة متجددة",
+        "prompt": "«yenilenebilir enerji» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "emisyon",
+        "ar": "انبعاث",
+        "prompt": "«emisyon» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "ekosistem",
+        "ar": "نظام بيئي",
+        "prompt": "«ekosistem» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "tüketim",
+        "ar": "استهلاك",
+        "prompt": "«tüketim» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "koruma",
+        "ar": "حماية",
+        "prompt": "«koruma» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "enflasyon",
+        "ar": "تضخم",
+        "prompt": "«enflasyon» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "yatırım",
+        "ar": "استثمار",
+        "prompt": "«yatırım» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "istihdam",
+        "ar": "توظيف",
+        "prompt": "«istihdam» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "rekabet",
+        "ar": "منافسة",
+        "prompt": "«rekabet» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "üretim",
+        "ar": "إنتاج",
+        "prompt": "«üretim» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "verimlilik",
+        "ar": "إنتاجية",
+        "prompt": "«verimlilik» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "piyasa",
+        "ar": "سوق",
+        "prompt": "«piyasa» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "talep artışı",
+        "ar": "ارتفاع الطلب",
+        "prompt": "«talep artışı» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "ihracat",
+        "ar": "تصدير",
+        "prompt": "«ihracat» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "ithalat",
+        "ar": "استيراد",
+        "prompt": "«ithalat» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "manşet",
+        "ar": "عنوان رئيسي",
+        "prompt": "«manşet» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "yayın",
+        "ar": "بث",
+        "prompt": "«yayın» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "reklam",
+        "ar": "إعلان",
+        "prompt": "«reklam» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "izleyici",
+        "ar": "مشاهد",
+        "prompt": "«izleyici» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "algı",
+        "ar": "إدراك",
+        "prompt": "«algı» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "tarafsızlık",
+        "ar": "حياد",
+        "prompt": "«tarafsızlık» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "doğrulama",
+        "ar": "تحقق",
+        "prompt": "«doğrulama» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "gündem",
+        "ar": "جدول الاهتمامات",
+        "prompt": "«gündem» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "basın",
+        "ar": "صحافة",
+        "prompt": "«basın» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "kamuoyu",
+        "ar": "رأي عام",
+        "prompt": "«kamuoyu» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "uzlaşma",
+        "ar": "تسوية",
+        "prompt": "«uzlaşma» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "müzakere",
+        "ar": "تفاوض",
+        "prompt": "«müzakere» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "koşul",
+        "ar": "شرط",
+        "prompt": "«koşul» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "teklif",
+        "ar": "عرض",
+        "prompt": "«teklif» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "taviz",
+        "ar": "تنازل",
+        "prompt": "«taviz» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "taahhüt",
+        "ar": "التزام",
+        "prompt": "«taahhüt» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "yetki",
+        "ar": "صلاحية",
+        "prompt": "«yetki» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "gerekçe",
+        "ar": "مبرر",
+        "prompt": "«gerekçe» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "alternatif",
+        "ar": "بديل",
+        "prompt": "«alternatif» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التفاوض",
+        "cue": "öncelik",
+        "ar": "أولوية",
+        "prompt": "«öncelik» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "yeterlilik",
+        "ar": "كفاءة",
+        "prompt": "«yeterlilik» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "uzmanlık",
+        "ar": "تخصص",
+        "prompt": "«uzmanlık» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "performans",
+        "ar": "أداء",
+        "prompt": "«performans» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "değerlendirme",
+        "ar": "تقييم",
+        "prompt": "«değerlendirme» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "sorumluluk",
+        "ar": "مسؤولية",
+        "prompt": "«sorumluluk» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "strateji",
+        "ar": "استراتيجية",
+        "prompt": "«strateji» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "motivasyon",
+        "ar": "دافع",
+        "prompt": "«motivasyon» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "liderlik",
+        "ar": "قيادة",
+        "prompt": "«liderlik» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "iş birliği",
+        "ar": "تعاون",
+        "prompt": "«iş birliği» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التعليم والعمل",
+        "cue": "uyum",
+        "ar": "تأقلم",
+        "prompt": "«uyum» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "yapay zekâ",
+        "ar": "ذكاء اصطناعي",
+        "prompt": "«yapay zekâ» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "otomasyon",
+        "ar": "أتمتة",
+        "prompt": "«otomasyon» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "gizlilik",
+        "ar": "خصوصية",
+        "prompt": "«gizlilik» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "algoritma",
+        "ar": "خوارزمية",
+        "prompt": "«algoritma» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "siber güvenlik",
+        "ar": "أمن سيبراني",
+        "prompt": "«siber güvenlik» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "dijitalleşme",
+        "ar": "رقمنة",
+        "prompt": "«dijitalleşme» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "yenilik",
+        "ar": "ابتكار",
+        "prompt": "«yenilik» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "altyapı",
+        "ar": "بنية تحتية",
+        "prompt": "«altyapı» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "platform",
+        "ar": "منصة",
+        "prompt": "«platform» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التقنية",
+        "cue": "etkileşim",
+        "ar": "تفاعل",
+        "prompt": "«etkileşim» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "kimlik",
+        "ar": "هوية",
+        "prompt": "«kimlik» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "çeşitlilik",
+        "ar": "تنوع",
+        "prompt": "«çeşitlilik» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "önyargı",
+        "ar": "تحيز مسبق",
+        "prompt": "«önyargı» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "kalıp yargı",
+        "ar": "صورة نمطية",
+        "prompt": "«kalıp yargı» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "miras",
+        "ar": "تراث",
+        "prompt": "«miras» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "değer",
+        "ar": "قيمة",
+        "prompt": "«değer» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "aidiyet",
+        "ar": "انتماء",
+        "prompt": "«aidiyet» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "kuşak",
+        "ar": "جيل",
+        "prompt": "«kuşak» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "diyalog",
+        "ar": "حوار",
+        "prompt": "«diyalog» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "hoşgörü",
+        "ar": "تسامح",
+        "prompt": "«hoşgörü» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "hak",
+        "ar": "حق",
+        "prompt": "«hak» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "yasa",
+        "ar": "قانون",
+        "prompt": "«yasa» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "adalet",
+        "ar": "عدالة",
+        "prompt": "«adalet» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "eşitlik",
+        "ar": "مساواة",
+        "prompt": "«eşitlik» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "özgürlük",
+        "ar": "حرية",
+        "prompt": "«özgürlük» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "yükümlülük",
+        "ar": "التزام قانوني",
+        "prompt": "«yükümlülük» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "denetim",
+        "ar": "رقابة",
+        "prompt": "«denetim» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "düzenleme",
+        "ar": "تنظيم",
+        "prompt": "«düzenleme» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "ihlal",
+        "ar": "انتهاك",
+        "prompt": "«ihlal» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "القانون والمجتمع",
+        "cue": "itiraz",
+        "ar": "اعتراض",
+        "prompt": "«itiraz» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "kanıt",
+        "ar": "دليل",
+        "prompt": "«kanıt» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "varsayım",
+        "ar": "افتراض",
+        "prompt": "«varsayım» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "çıkarım",
+        "ar": "استنتاج",
+        "prompt": "«çıkarım» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "tutarlılık",
+        "ar": "اتساق",
+        "prompt": "«tutarlılık» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "çelişki",
+        "ar": "تناقض",
+        "prompt": "«çelişki» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "etken",
+        "ar": "عامل",
+        "prompt": "«etken» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "ölçüt",
+        "ar": "معيار",
+        "prompt": "«ölçüt» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "yaklaşım",
+        "ar": "نهج",
+        "prompt": "«yaklaşım» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "kapsam",
+        "ar": "نطاق",
+        "prompt": "«kapsam» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "etki",
+        "ar": "تأثير",
+        "prompt": "«etki» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "kriz",
+        "ar": "أزمة",
+        "prompt": "«kriz» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "risk",
+        "ar": "مخاطرة",
+        "prompt": "«risk» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "önlem",
+        "ar": "إجراء وقائي",
+        "prompt": "«önlem» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "belirsizlik",
+        "ar": "عدم يقين",
+        "prompt": "«belirsizlik» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "engel",
+        "ar": "عائق",
+        "prompt": "«engel» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "uygulama planı",
+        "ar": "خطة تنفيذ",
+        "prompt": "«uygulama planı» hakkında karşıt görüşleri değerlendirerek bir sonuca var."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "kaynak yönetimi",
+        "ar": "إدارة الموارد",
+        "prompt": "«kaynak yönetimi» kavramını ele alan bir tartışmada görüşünü iki gerekçeyle savun."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "çözüm odaklılık",
+        "ar": "تركيز على الحلول",
+        "prompt": "«çözüm odaklılık» ile ilgili bir kararın olumlu ve olumsuz sonuçlarını karşılaştır."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "esneklik",
+        "ar": "مرونة",
+        "prompt": "«esneklik» konusunda bir itiraza kibarca yanıt ver ve alternatif öner."
+      },
+      {
+        "topic": "إدارة المشكلات",
+        "cue": "dayanıklılık",
+        "ar": "قدرة على الصمود",
+        "prompt": "«dayanıklılık» ile ilgili somut bir sorun seç ve çözümün sınırlarını tartış."
+      }
+    ]
+  },
+  "C1": {
+    "vocab": [
+      {
+        "es": "hipotez",
+        "ar": "فرضية"
+      },
+      {
+        "es": "yöntembilim",
+        "ar": "منهجية"
+      },
+      {
+        "es": "örneklem",
+        "ar": "عينة"
+      },
+      {
+        "es": "geçerlilik",
+        "ar": "صلاحية"
+      },
+      {
+        "es": "güvenilirlik",
+        "ar": "موثوقية"
+      },
+      {
+        "es": "değişken",
+        "ar": "متغير"
+      },
+      {
+        "es": "bulgu",
+        "ar": "نتيجة بحثية"
+      },
+      {
+        "es": "korelasyon",
+        "ar": "ارتباط"
+      },
+      {
+        "es": "nedensellik",
+        "ar": "سببية"
+      },
+      {
+        "es": "genelleme",
+        "ar": "تعميم"
+      },
+      {
+        "es": "söylem",
+        "ar": "خطاب"
+      },
+      {
+        "es": "argüman",
+        "ar": "حجة"
+      },
+      {
+        "es": "karşı argüman",
+        "ar": "حجة مضادة"
+      },
+      {
+        "es": "öncül",
+        "ar": "مقدمة منطقية"
+      },
+      {
+        "es": "sav",
+        "ar": "أطروحة"
+      },
+      {
+        "es": "gerekçelendirme",
+        "ar": "تسويغ"
+      },
+      {
+        "es": "vurgu",
+        "ar": "تأكيد"
+      },
+      {
+        "es": "bağlam",
+        "ar": "سياق"
+      },
+      {
+        "es": "üslup",
+        "ar": "أسلوب"
+      },
+      {
+        "es": "ima",
+        "ar": "تلميح"
+      },
+      {
+        "es": "yönetişim",
+        "ar": "حوكمة"
+      },
+      {
+        "es": "şeffaflık",
+        "ar": "شفافية"
+      },
+      {
+        "es": "hesap verebilirlik",
+        "ar": "مساءلة"
+      },
+      {
+        "es": "meşruiyet",
+        "ar": "شرعية"
+      },
+      {
+        "es": "paydaş",
+        "ar": "طرف معني"
+      },
+      {
+        "es": "kurumsallaşma",
+        "ar": "مأسسة"
+      },
+      {
+        "es": "yetkilendirme",
+        "ar": "تفويض"
+      },
+      {
+        "es": "eşgüdüm",
+        "ar": "تنسيق"
+      },
+      {
+        "es": "denetleme",
+        "ar": "مراقبة"
+      },
+      {
+        "es": "uygulayıcı",
+        "ar": "جهة منفذة"
+      },
+      {
+        "es": "gelir dağılımı",
+        "ar": "توزيع الدخل"
+      },
+      {
+        "es": "yoksulluk",
+        "ar": "فقر"
+      },
+      {
+        "es": "refah",
+        "ar": "رفاه"
+      },
+      {
+        "es": "kalkınma",
+        "ar": "تنمية"
+      },
+      {
+        "es": "maliye politikası",
+        "ar": "سياسة مالية"
+      },
+      {
+        "es": "sermaye",
+        "ar": "رأس مال"
+      },
+      {
+        "es": "teşvik",
+        "ar": "حافز"
+      },
+      {
+        "es": "durgunluk",
+        "ar": "ركود"
+      },
+      {
+        "es": "istikrar",
+        "ar": "استقرار"
+      },
+      {
+        "es": "katma değer",
+        "ar": "قيمة مضافة"
+      },
+      {
+        "es": "toplumsal hareketlilik",
+        "ar": "حراك اجتماعي"
+      },
+      {
+        "es": "ayrımcılık",
+        "ar": "تمييز"
+      },
+      {
+        "es": "kutuplaşma",
+        "ar": "استقطاب"
+      },
+      {
+        "es": "dışlanma",
+        "ar": "إقصاء"
+      },
+      {
+        "es": "temsil",
+        "ar": "تمثيل"
+      },
+      {
+        "es": "çoğulculuk",
+        "ar": "تعددية"
+      },
+      {
+        "es": "kamusal alan",
+        "ar": "مجال عام"
+      },
+      {
+        "es": "toplumsal cinsiyet",
+        "ar": "نوع اجتماعي"
+      },
+      {
+        "es": "demografik dönüşüm",
+        "ar": "تحول ديموغرافي"
+      },
+      {
+        "es": "göç",
+        "ar": "هجرة"
+      },
+      {
+        "es": "etik",
+        "ar": "أخلاقيات"
+      },
+      {
+        "es": "vicdan",
+        "ar": "ضمير"
+      },
+      {
+        "es": "çıkar çatışması",
+        "ar": "تضارب مصالح"
+      },
+      {
+        "es": "mahremiyet",
+        "ar": "خصوصية شخصية"
+      },
+      {
+        "es": "özerklik",
+        "ar": "استقلالية"
+      },
+      {
+        "es": "orantılılık",
+        "ar": "تناسب"
+      },
+      {
+        "es": "hakkaniyet",
+        "ar": "إنصاف"
+      },
+      {
+        "es": "ikilem",
+        "ar": "معضلة"
+      },
+      {
+        "es": "ilke",
+        "ar": "مبدأ"
+      },
+      {
+        "es": "değer yargısı",
+        "ar": "حكم قيمي"
+      },
+      {
+        "es": "anlatıcı",
+        "ar": "راوٍ"
+      },
+      {
+        "es": "kurgu",
+        "ar": "حبكة أو تخييل"
+      },
+      {
+        "es": "metafor",
+        "ar": "استعارة"
+      },
+      {
+        "es": "ironi",
+        "ar": "مفارقة ساخرة"
+      },
+      {
+        "es": "anlatım",
+        "ar": "تعبير"
+      },
+      {
+        "es": "betimleme",
+        "ar": "وصف"
+      },
+      {
+        "es": "çözümleme",
+        "ar": "تحليل"
+      },
+      {
+        "es": "yorumlama",
+        "ar": "تفسير"
+      },
+      {
+        "es": "alt metin",
+        "ar": "معنى ضمني"
+      },
+      {
+        "es": "anlam katmanı",
+        "ar": "طبقة دلالية"
+      },
+      {
+        "es": "dezenformasyon",
+        "ar": "تضليل متعمد"
+      },
+      {
+        "es": "manipülasyon",
+        "ar": "تلاعب"
+      },
+      {
+        "es": "sansür",
+        "ar": "رقابة على النشر"
+      },
+      {
+        "es": "editoryal bağımsızlık",
+        "ar": "استقلال تحريري"
+      },
+      {
+        "es": "medya okuryazarlığı",
+        "ar": "دراية إعلامية"
+      },
+      {
+        "es": "doğruluk payı",
+        "ar": "قدر من الصحة"
+      },
+      {
+        "es": "kanıtlanabilirlik",
+        "ar": "قابلية الإثبات"
+      },
+      {
+        "es": "kaynakça",
+        "ar": "قائمة مراجع"
+      },
+      {
+        "es": "çerçeveleme",
+        "ar": "تأطير"
+      },
+      {
+        "es": "görünürlük",
+        "ar": "ظهور"
+      },
+      {
+        "es": "mevzuat",
+        "ar": "تشريعات"
+      },
+      {
+        "es": "yaptırım",
+        "ar": "جزاء"
+      },
+      {
+        "es": "arabuluculuk",
+        "ar": "وساطة"
+      },
+      {
+        "es": "mutabakat",
+        "ar": "توافق"
+      },
+      {
+        "es": "önceliklendirme",
+        "ar": "ترتيب الأولويات"
+      },
+      {
+        "es": "etki analizi",
+        "ar": "تحليل الأثر"
+      },
+      {
+        "es": "uygulanabilirlik",
+        "ar": "قابلية التنفيذ"
+      },
+      {
+        "es": "izleme",
+        "ar": "متابعة"
+      },
+      {
+        "es": "öngörü",
+        "ar": "استشراف"
+      },
+      {
+        "es": "düzenleyici çerçeve",
+        "ar": "إطار تنظيمي"
+      },
+      {
+        "es": "tümdengelim",
+        "ar": "استنباط"
+      },
+      {
+        "es": "tümevarım",
+        "ar": "استقراء"
+      },
+      {
+        "es": "yanlılık",
+        "ar": "انحياز"
+      },
+      {
+        "es": "ön kabul",
+        "ar": "مسلمة مسبقة"
+      },
+      {
+        "es": "karşıt örnek",
+        "ar": "مثال مضاد"
+      },
+      {
+        "es": "olasılık hesabı",
+        "ar": "حساب الاحتمالات"
+      },
+      {
+        "es": "çürütme",
+        "ar": "دحض"
+      },
+      {
+        "es": "ayırt etme",
+        "ar": "تمييز"
+      },
+      {
+        "es": "görelilik",
+        "ar": "نسبية"
+      },
+      {
+        "es": "nesnellik",
+        "ar": "موضوعية"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البحث",
+        "cue": "hipotez",
+        "ar": "فرضية",
+        "prompt": "«hipotez» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "البحث",
+        "cue": "yöntembilim",
+        "ar": "منهجية",
+        "prompt": "«yöntembilim» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "البحث",
+        "cue": "örneklem",
+        "ar": "عينة",
+        "prompt": "«örneklem» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "البحث",
+        "cue": "geçerlilik",
+        "ar": "صلاحية",
+        "prompt": "«geçerlilik» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "البحث",
+        "cue": "güvenilirlik",
+        "ar": "موثوقية",
+        "prompt": "«güvenilirlik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "البحث",
+        "cue": "değişken",
+        "ar": "متغير",
+        "prompt": "«değişken» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "البحث",
+        "cue": "bulgu",
+        "ar": "نتيجة بحثية",
+        "prompt": "«bulgu» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "البحث",
+        "cue": "korelasyon",
+        "ar": "ارتباط",
+        "prompt": "«korelasyon» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "البحث",
+        "cue": "nedensellik",
+        "ar": "سببية",
+        "prompt": "«nedensellik» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "البحث",
+        "cue": "genelleme",
+        "ar": "تعميم",
+        "prompt": "«genelleme» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "söylem",
+        "ar": "خطاب",
+        "prompt": "«söylem» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "argüman",
+        "ar": "حجة",
+        "prompt": "«argüman» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "karşı argüman",
+        "ar": "حجة مضادة",
+        "prompt": "«karşı argüman» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "öncül",
+        "ar": "مقدمة منطقية",
+        "prompt": "«öncül» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "sav",
+        "ar": "أطروحة",
+        "prompt": "«sav» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "gerekçelendirme",
+        "ar": "تسويغ",
+        "prompt": "«gerekçelendirme» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "vurgu",
+        "ar": "تأكيد",
+        "prompt": "«vurgu» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "bağlam",
+        "ar": "سياق",
+        "prompt": "«bağlam» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "üslup",
+        "ar": "أسلوب",
+        "prompt": "«üslup» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الخطاب",
+        "cue": "ima",
+        "ar": "تلميح",
+        "prompt": "«ima» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "yönetişim",
+        "ar": "حوكمة",
+        "prompt": "«yönetişim» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "şeffaflık",
+        "ar": "شفافية",
+        "prompt": "«şeffaflık» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "hesap verebilirlik",
+        "ar": "مساءلة",
+        "prompt": "«hesap verebilirlik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "meşruiyet",
+        "ar": "شرعية",
+        "prompt": "«meşruiyet» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "paydaş",
+        "ar": "طرف معني",
+        "prompt": "«paydaş» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "kurumsallaşma",
+        "ar": "مأسسة",
+        "prompt": "«kurumsallaşma» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "yetkilendirme",
+        "ar": "تفويض",
+        "prompt": "«yetkilendirme» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "eşgüdüm",
+        "ar": "تنسيق",
+        "prompt": "«eşgüdüm» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "denetleme",
+        "ar": "مراقبة",
+        "prompt": "«denetleme» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "المؤسسات",
+        "cue": "uygulayıcı",
+        "ar": "جهة منفذة",
+        "prompt": "«uygulayıcı» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "gelir dağılımı",
+        "ar": "توزيع الدخل",
+        "prompt": "«gelir dağılımı» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "yoksulluk",
+        "ar": "فقر",
+        "prompt": "«yoksulluk» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "refah",
+        "ar": "رفاه",
+        "prompt": "«refah» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "kalkınma",
+        "ar": "تنمية",
+        "prompt": "«kalkınma» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "maliye politikası",
+        "ar": "سياسة مالية",
+        "prompt": "«maliye politikası» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "sermaye",
+        "ar": "رأس مال",
+        "prompt": "«sermaye» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "teşvik",
+        "ar": "حافز",
+        "prompt": "«teşvik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "durgunluk",
+        "ar": "ركود",
+        "prompt": "«durgunluk» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "istikrar",
+        "ar": "استقرار",
+        "prompt": "«istikrar» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "cue": "katma değer",
+        "ar": "قيمة مضافة",
+        "prompt": "«katma değer» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "toplumsal hareketlilik",
+        "ar": "حراك اجتماعي",
+        "prompt": "«toplumsal hareketlilik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "ayrımcılık",
+        "ar": "تمييز",
+        "prompt": "«ayrımcılık» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "kutuplaşma",
+        "ar": "استقطاب",
+        "prompt": "«kutuplaşma» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "dışlanma",
+        "ar": "إقصاء",
+        "prompt": "«dışlanma» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "temsil",
+        "ar": "تمثيل",
+        "prompt": "«temsil» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "çoğulculuk",
+        "ar": "تعددية",
+        "prompt": "«çoğulculuk» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "kamusal alan",
+        "ar": "مجال عام",
+        "prompt": "«kamusal alan» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "toplumsal cinsiyet",
+        "ar": "نوع اجتماعي",
+        "prompt": "«toplumsal cinsiyet» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "demografik dönüşüm",
+        "ar": "تحول ديموغرافي",
+        "prompt": "«demografik dönüşüm» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "göç",
+        "ar": "هجرة",
+        "prompt": "«göç» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "etik",
+        "ar": "أخلاقيات",
+        "prompt": "«etik» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "vicdan",
+        "ar": "ضمير",
+        "prompt": "«vicdan» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "çıkar çatışması",
+        "ar": "تضارب مصالح",
+        "prompt": "«çıkar çatışması» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "mahremiyet",
+        "ar": "خصوصية شخصية",
+        "prompt": "«mahremiyet» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "özerklik",
+        "ar": "استقلالية",
+        "prompt": "«özerklik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "orantılılık",
+        "ar": "تناسب",
+        "prompt": "«orantılılık» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "hakkaniyet",
+        "ar": "إنصاف",
+        "prompt": "«hakkaniyet» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "ikilem",
+        "ar": "معضلة",
+        "prompt": "«ikilem» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "ilke",
+        "ar": "مبدأ",
+        "prompt": "«ilke» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الأخلاق",
+        "cue": "değer yargısı",
+        "ar": "حكم قيمي",
+        "prompt": "«değer yargısı» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "anlatıcı",
+        "ar": "راوٍ",
+        "prompt": "«anlatıcı» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "kurgu",
+        "ar": "حبكة أو تخييل",
+        "prompt": "«kurgu» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "metafor",
+        "ar": "استعارة",
+        "prompt": "«metafor» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "ironi",
+        "ar": "مفارقة ساخرة",
+        "prompt": "«ironi» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "anlatım",
+        "ar": "تعبير",
+        "prompt": "«anlatım» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "betimleme",
+        "ar": "وصف",
+        "prompt": "«betimleme» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "çözümleme",
+        "ar": "تحليل",
+        "prompt": "«çözümleme» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "yorumlama",
+        "ar": "تفسير",
+        "prompt": "«yorumlama» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "alt metin",
+        "ar": "معنى ضمني",
+        "prompt": "«alt metin» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "anlam katmanı",
+        "ar": "طبقة دلالية",
+        "prompt": "«anlam katmanı» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "dezenformasyon",
+        "ar": "تضليل متعمد",
+        "prompt": "«dezenformasyon» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "manipülasyon",
+        "ar": "تلاعب",
+        "prompt": "«manipülasyon» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "sansür",
+        "ar": "رقابة على النشر",
+        "prompt": "«sansür» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "editoryal bağımsızlık",
+        "ar": "استقلال تحريري",
+        "prompt": "«editoryal bağımsızlık» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "medya okuryazarlığı",
+        "ar": "دراية إعلامية",
+        "prompt": "«medya okuryazarlığı» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "doğruluk payı",
+        "ar": "قدر من الصحة",
+        "prompt": "«doğruluk payı» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "kanıtlanabilirlik",
+        "ar": "قابلية الإثبات",
+        "prompt": "«kanıtlanabilirlik» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "kaynakça",
+        "ar": "قائمة مراجع",
+        "prompt": "«kaynakça» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "çerçeveleme",
+        "ar": "تأطير",
+        "prompt": "«çerçeveleme» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "الإعلام المتقدم",
+        "cue": "görünürlük",
+        "ar": "ظهور",
+        "prompt": "«görünürlük» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "mevzuat",
+        "ar": "تشريعات",
+        "prompt": "«mevzuat» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "yaptırım",
+        "ar": "جزاء",
+        "prompt": "«yaptırım» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "arabuluculuk",
+        "ar": "وساطة",
+        "prompt": "«arabuluculuk» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "mutabakat",
+        "ar": "توافق",
+        "prompt": "«mutabakat» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "önceliklendirme",
+        "ar": "ترتيب الأولويات",
+        "prompt": "«önceliklendirme» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "etki analizi",
+        "ar": "تحليل الأثر",
+        "prompt": "«etki analizi» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "uygulanabilirlik",
+        "ar": "قابلية التنفيذ",
+        "prompt": "«uygulanabilirlik» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "izleme",
+        "ar": "متابعة",
+        "prompt": "«izleme» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "öngörü",
+        "ar": "استشراف",
+        "prompt": "«öngörü» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "السياسات",
+        "cue": "düzenleyici çerçeve",
+        "ar": "إطار تنظيمي",
+        "prompt": "«düzenleyici çerçeve» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "tümdengelim",
+        "ar": "استنباط",
+        "prompt": "«tümdengelim» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "tümevarım",
+        "ar": "استقراء",
+        "prompt": "«tümevarım» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "yanlılık",
+        "ar": "انحياز",
+        "prompt": "«yanlılık» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "ön kabul",
+        "ar": "مسلمة مسبقة",
+        "prompt": "«ön kabul» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "karşıt örnek",
+        "ar": "مثال مضاد",
+        "prompt": "«karşıt örnek» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "olasılık hesabı",
+        "ar": "حساب الاحتمالات",
+        "prompt": "«olasılık hesabı» hakkında bir toplantıda gerekçeli, ölçülü bir öneri sun."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "çürütme",
+        "ar": "دحض",
+        "prompt": "«çürütme» kavramını bir meslektaşına açıkla ve uygulamadaki sınırlarını tartış."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "ayırt etme",
+        "ar": "تمييز",
+        "prompt": "«ayırt etme» konusunda bir iddia ortaya koy, dayanaklarını ve varsayımlarını belirt."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "görelilik",
+        "ar": "نسبية",
+        "prompt": "«görelilik» ile ilgili bir uzman görüşünü eleştirel biçimde değerlendir."
+      },
+      {
+        "topic": "التفكير النقدي",
+        "cue": "nesnellik",
+        "ar": "موضوعية",
+        "prompt": "«nesnellik» kavramına ilişkin iki yaklaşımı kıyasla ve hangi koşulda hangisinin uygun olduğunu açıkla."
+      }
+    ]
+  },
+  "C2": {
+    "vocab": [
+      {
+        "es": "çok anlamlılık",
+        "ar": "تعدد المعاني"
+      },
+      {
+        "es": "eşdizimlilik",
+        "ar": "تلازم لفظي"
+      },
+      {
+        "es": "yan anlam",
+        "ar": "دلالة ثانوية"
+      },
+      {
+        "es": "örtük anlam",
+        "ar": "معنى ضمني"
+      },
+      {
+        "es": "çağrışım",
+        "ar": "إيحاء"
+      },
+      {
+        "es": "anlam kayması",
+        "ar": "انزياح دلالي"
+      },
+      {
+        "es": "deyimleşme",
+        "ar": "تحول إلى تعبير اصطلاحي"
+      },
+      {
+        "es": "gösterge",
+        "ar": "علامة"
+      },
+      {
+        "es": "edimbilim",
+        "ar": "تداولية"
+      },
+      {
+        "es": "anlambilim",
+        "ar": "علم الدلالة"
+      },
+      {
+        "es": "kinaye",
+        "ar": "كناية"
+      },
+      {
+        "es": "istiare",
+        "ar": "استعارة بلاغية"
+      },
+      {
+        "es": "mübalağa",
+        "ar": "مبالغة"
+      },
+      {
+        "es": "tezat",
+        "ar": "تضاد"
+      },
+      {
+        "es": "telmih",
+        "ar": "تلميح أدبي"
+      },
+      {
+        "es": "hiciv",
+        "ar": "هجاء"
+      },
+      {
+        "es": "taşlama",
+        "ar": "نقد ساخر"
+      },
+      {
+        "es": "üstü kapalı anlatım",
+        "ar": "تعبير موارب"
+      },
+      {
+        "es": "retorik",
+        "ar": "بلاغة"
+      },
+      {
+        "es": "hitabet",
+        "ar": "خطابة"
+      },
+      {
+        "es": "epistemoloji",
+        "ar": "نظرية المعرفة"
+      },
+      {
+        "es": "ontoloji",
+        "ar": "علم الوجود"
+      },
+      {
+        "es": "determinizm",
+        "ar": "حتمية"
+      },
+      {
+        "es": "özgür irade",
+        "ar": "إرادة حرة"
+      },
+      {
+        "es": "varoluş",
+        "ar": "وجود"
+      },
+      {
+        "es": "bilinç",
+        "ar": "وعي"
+      },
+      {
+        "es": "öznel deneyim",
+        "ar": "تجربة ذاتية"
+      },
+      {
+        "es": "aşkınlık",
+        "ar": "تعالٍ"
+      },
+      {
+        "es": "içkinlik",
+        "ar": "محايثة"
+      },
+      {
+        "es": "paradigma",
+        "ar": "نموذج فكري"
+      },
+      {
+        "es": "safsata",
+        "ar": "مغالطة"
+      },
+      {
+        "es": "döngüsel akıl yürütme",
+        "ar": "استدلال دائري"
+      },
+      {
+        "es": "yanlış ikilem",
+        "ar": "ثنائية زائفة"
+      },
+      {
+        "es": "çürütülebilirlik",
+        "ar": "قابلية الدحض"
+      },
+      {
+        "es": "kanıt yükü",
+        "ar": "عبء الإثبات"
+      },
+      {
+        "es": "mantıksal zorunluluk",
+        "ar": "ضرورة منطقية"
+      },
+      {
+        "es": "önermeler",
+        "ar": "قضايا منطقية"
+      },
+      {
+        "es": "karşıolgusal düşünme",
+        "ar": "تفكير في خلاف الواقع"
+      },
+      {
+        "es": "iç tutarlılık",
+        "ar": "اتساق داخلي"
+      },
+      {
+        "es": "örtük varsayım",
+        "ar": "افتراض ضمني"
+      },
+      {
+        "es": "metinlerarasılık",
+        "ar": "تناص"
+      },
+      {
+        "es": "çok seslilik",
+        "ar": "تعدد الأصوات"
+      },
+      {
+        "es": "anlatı düzlemi",
+        "ar": "مستوى السرد"
+      },
+      {
+        "es": "güvenilmez anlatıcı",
+        "ar": "راوٍ غير موثوق"
+      },
+      {
+        "es": "estetik",
+        "ar": "جماليات"
+      },
+      {
+        "es": "alegori",
+        "ar": "رمزية قصصية"
+      },
+      {
+        "es": "biçem",
+        "ar": "أسلوب أدبي"
+      },
+      {
+        "es": "leitmotif",
+        "ar": "لازمة متكررة"
+      },
+      {
+        "es": "katarsis",
+        "ar": "تطهير انفعالي"
+      },
+      {
+        "es": "parodi",
+        "ar": "محاكاة ساخرة"
+      },
+      {
+        "es": "hegemonya",
+        "ar": "هيمنة"
+      },
+      {
+        "es": "toplumsal sözleşme",
+        "ar": "عقد اجتماعي"
+      },
+      {
+        "es": "egemenlik",
+        "ar": "سيادة"
+      },
+      {
+        "es": "meşrulaştırma",
+        "ar": "إضفاء الشرعية"
+      },
+      {
+        "es": "merkezileşme",
+        "ar": "مركزية"
+      },
+      {
+        "es": "yerinden yönetim",
+        "ar": "إدارة لامركزية"
+      },
+      {
+        "es": "kurumsal hafıza",
+        "ar": "ذاكرة مؤسسية"
+      },
+      {
+        "es": "güç asimetrisi",
+        "ar": "اختلال توازن القوة"
+      },
+      {
+        "es": "kamusal müzakere",
+        "ar": "مداولة عامة"
+      },
+      {
+        "es": "sivil toplum",
+        "ar": "مجتمع مدني"
+      },
+      {
+        "es": "dışsallık",
+        "ar": "أثر خارجي"
+      },
+      {
+        "es": "fırsat maliyeti",
+        "ar": "تكلفة الفرصة البديلة"
+      },
+      {
+        "es": "ahlaki tehlike",
+        "ar": "مخاطر سلوكية بعد التأمين"
+      },
+      {
+        "es": "bilgi asimetrisi",
+        "ar": "عدم تماثل المعلومات"
+      },
+      {
+        "es": "ölçek ekonomisi",
+        "ar": "وفورات الحجم"
+      },
+      {
+        "es": "dağıtım adaleti",
+        "ar": "عدالة توزيعية"
+      },
+      {
+        "es": "üretkenlik artışı",
+        "ar": "زيادة الإنتاجية"
+      },
+      {
+        "es": "yapısal dönüşüm",
+        "ar": "تحول هيكلي"
+      },
+      {
+        "es": "döngüsel ekonomi",
+        "ar": "اقتصاد دائري"
+      },
+      {
+        "es": "kuşaklar arası adalet",
+        "ar": "عدالة بين الأجيال"
+      },
+      {
+        "es": "operasyonelleştirme",
+        "ar": "تعريف إجرائي"
+      },
+      {
+        "es": "seçim yanlılığı",
+        "ar": "انحياز الاختيار"
+      },
+      {
+        "es": "karıştırıcı değişken",
+        "ar": "متغير مربك"
+      },
+      {
+        "es": "duyarlılık analizi",
+        "ar": "تحليل الحساسية"
+      },
+      {
+        "es": "meta analiz",
+        "ar": "تحليل تلوي"
+      },
+      {
+        "es": "tekrarlanabilirlik",
+        "ar": "قابلية التكرار"
+      },
+      {
+        "es": "iç geçerlilik",
+        "ar": "صلاحية داخلية"
+      },
+      {
+        "es": "dış geçerlilik",
+        "ar": "صلاحية خارجية"
+      },
+      {
+        "es": "ölçüm hatası",
+        "ar": "خطأ القياس"
+      },
+      {
+        "es": "kanıt sentezi",
+        "ar": "تركيب الأدلة"
+      },
+      {
+        "es": "ince eleyip sık dokumak",
+        "ar": "يدقق بشدة"
+      },
+      {
+        "es": "gözden düşmek",
+        "ar": "يفقد مكانته"
+      },
+      {
+        "es": "ipe un sermek",
+        "ar": "يختلق الأعذار للمماطلة"
+      },
+      {
+        "es": "kaş yapayım derken göz çıkarmak",
+        "ar": "يفسد أكثر مما يصلح"
+      },
+      {
+        "es": "lafı dolandırmak",
+        "ar": "يلف ويدور"
+      },
+      {
+        "es": "taşın altına elini koymak",
+        "ar": "يتحمل المسؤولية"
+      },
+      {
+        "es": "nabza göre şerbet vermek",
+        "ar": "يجامل بحسب رغبة المخاطب"
+      },
+      {
+        "es": "pireyi deve yapmak",
+        "ar": "يضخم مشكلة صغيرة"
+      },
+      {
+        "es": "bir çuval inciri berbat etmek",
+        "ar": "يفسد عملاً كاملاً"
+      },
+      {
+        "es": "ağzından baklayı çıkarmak",
+        "ar": "يفشي ما كان يخفيه"
+      },
+      {
+        "es": "çıkmaz",
+        "ar": "طريق مسدود"
+      },
+      {
+        "es": "ödünleşim",
+        "ar": "مقايضة بين مصالح"
+      },
+      {
+        "es": "asgari müşterek",
+        "ar": "قاسم مشترك أدنى"
+      },
+      {
+        "es": "iyi niyet",
+        "ar": "حسن نية"
+      },
+      {
+        "es": "karşılıklılık",
+        "ar": "معاملة بالمثل"
+      },
+      {
+        "es": "bağlayıcılık",
+        "ar": "قوة إلزامية"
+      },
+      {
+        "es": "çekince",
+        "ar": "تحفظ"
+      },
+      {
+        "es": "uzlaşı zemini",
+        "ar": "أرضية توافق"
+      },
+      {
+        "es": "zımni onay",
+        "ar": "موافقة ضمنية"
+      },
+      {
+        "es": "nihai hüküm",
+        "ar": "حكم نهائي"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "الدلالات",
+        "cue": "çok anlamlılık",
+        "ar": "تعدد المعاني",
+        "prompt": "«çok anlamlılık» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "eşdizimlilik",
+        "ar": "تلازم لفظي",
+        "prompt": "«eşdizimlilik» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "yan anlam",
+        "ar": "دلالة ثانوية",
+        "prompt": "«yan anlam» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "örtük anlam",
+        "ar": "معنى ضمني",
+        "prompt": "«örtük anlam» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "çağrışım",
+        "ar": "إيحاء",
+        "prompt": "«çağrışım» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "anlam kayması",
+        "ar": "انزياح دلالي",
+        "prompt": "«anlam kayması» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "deyimleşme",
+        "ar": "تحول إلى تعبير اصطلاحي",
+        "prompt": "«deyimleşme» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "gösterge",
+        "ar": "علامة",
+        "prompt": "«gösterge» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "edimbilim",
+        "ar": "تداولية",
+        "prompt": "«edimbilim» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الدلالات",
+        "cue": "anlambilim",
+        "ar": "علم الدلالة",
+        "prompt": "«anlambilim» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "kinaye",
+        "ar": "كناية",
+        "prompt": "«kinaye» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "istiare",
+        "ar": "استعارة بلاغية",
+        "prompt": "«istiare» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "mübalağa",
+        "ar": "مبالغة",
+        "prompt": "«mübalağa» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "tezat",
+        "ar": "تضاد",
+        "prompt": "«tezat» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "telmih",
+        "ar": "تلميح أدبي",
+        "prompt": "«telmih» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "hiciv",
+        "ar": "هجاء",
+        "prompt": "«hiciv» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "taşlama",
+        "ar": "نقد ساخر",
+        "prompt": "«taşlama» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "üstü kapalı anlatım",
+        "ar": "تعبير موارب",
+        "prompt": "«üstü kapalı anlatım» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "retorik",
+        "ar": "بلاغة",
+        "prompt": "«retorik» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "hitabet",
+        "ar": "خطابة",
+        "prompt": "«hitabet» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "epistemoloji",
+        "ar": "نظرية المعرفة",
+        "prompt": "«epistemoloji» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "ontoloji",
+        "ar": "علم الوجود",
+        "prompt": "«ontoloji» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "determinizm",
+        "ar": "حتمية",
+        "prompt": "«determinizm» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "özgür irade",
+        "ar": "إرادة حرة",
+        "prompt": "«özgür irade» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "varoluş",
+        "ar": "وجود",
+        "prompt": "«varoluş» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "bilinç",
+        "ar": "وعي",
+        "prompt": "«bilinç» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "öznel deneyim",
+        "ar": "تجربة ذاتية",
+        "prompt": "«öznel deneyim» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "aşkınlık",
+        "ar": "تعالٍ",
+        "prompt": "«aşkınlık» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "içkinlik",
+        "ar": "محايثة",
+        "prompt": "«içkinlik» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "paradigma",
+        "ar": "نموذج فكري",
+        "prompt": "«paradigma» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "safsata",
+        "ar": "مغالطة",
+        "prompt": "«safsata» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "döngüsel akıl yürütme",
+        "ar": "استدلال دائري",
+        "prompt": "«döngüsel akıl yürütme» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "yanlış ikilem",
+        "ar": "ثنائية زائفة",
+        "prompt": "«yanlış ikilem» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "çürütülebilirlik",
+        "ar": "قابلية الدحض",
+        "prompt": "«çürütülebilirlik» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "kanıt yükü",
+        "ar": "عبء الإثبات",
+        "prompt": "«kanıt yükü» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "mantıksal zorunluluk",
+        "ar": "ضرورة منطقية",
+        "prompt": "«mantıksal zorunluluk» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "önermeler",
+        "ar": "قضايا منطقية",
+        "prompt": "«önermeler» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "karşıolgusal düşünme",
+        "ar": "تفكير في خلاف الواقع",
+        "prompt": "«karşıolgusal düşünme» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "iç tutarlılık",
+        "ar": "اتساق داخلي",
+        "prompt": "«iç tutarlılık» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الاستدلال",
+        "cue": "örtük varsayım",
+        "ar": "افتراض ضمني",
+        "prompt": "«örtük varsayım» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "metinlerarasılık",
+        "ar": "تناص",
+        "prompt": "«metinlerarasılık» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "çok seslilik",
+        "ar": "تعدد الأصوات",
+        "prompt": "«çok seslilik» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "anlatı düzlemi",
+        "ar": "مستوى السرد",
+        "prompt": "«anlatı düzlemi» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "güvenilmez anlatıcı",
+        "ar": "راوٍ غير موثوق",
+        "prompt": "«güvenilmez anlatıcı» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "estetik",
+        "ar": "جماليات",
+        "prompt": "«estetik» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "alegori",
+        "ar": "رمزية قصصية",
+        "prompt": "«alegori» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "biçem",
+        "ar": "أسلوب أدبي",
+        "prompt": "«biçem» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "leitmotif",
+        "ar": "لازمة متكررة",
+        "prompt": "«leitmotif» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "katarsis",
+        "ar": "تطهير انفعالي",
+        "prompt": "«katarsis» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "cue": "parodi",
+        "ar": "محاكاة ساخرة",
+        "prompt": "«parodi» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "hegemonya",
+        "ar": "هيمنة",
+        "prompt": "«hegemonya» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "toplumsal sözleşme",
+        "ar": "عقد اجتماعي",
+        "prompt": "«toplumsal sözleşme» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "egemenlik",
+        "ar": "سيادة",
+        "prompt": "«egemenlik» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "meşrulaştırma",
+        "ar": "إضفاء الشرعية",
+        "prompt": "«meşrulaştırma» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "merkezileşme",
+        "ar": "مركزية",
+        "prompt": "«merkezileşme» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "yerinden yönetim",
+        "ar": "إدارة لامركزية",
+        "prompt": "«yerinden yönetim» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "kurumsal hafıza",
+        "ar": "ذاكرة مؤسسية",
+        "prompt": "«kurumsal hafıza» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "güç asimetrisi",
+        "ar": "اختلال توازن القوة",
+        "prompt": "«güç asimetrisi» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "kamusal müzakere",
+        "ar": "مداولة عامة",
+        "prompt": "«kamusal müzakere» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "المجتمع والسياسة",
+        "cue": "sivil toplum",
+        "ar": "مجتمع مدني",
+        "prompt": "«sivil toplum» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "dışsallık",
+        "ar": "أثر خارجي",
+        "prompt": "«dışsallık» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "fırsat maliyeti",
+        "ar": "تكلفة الفرصة البديلة",
+        "prompt": "«fırsat maliyeti» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "ahlaki tehlike",
+        "ar": "مخاطر سلوكية بعد التأمين",
+        "prompt": "«ahlaki tehlike» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "bilgi asimetrisi",
+        "ar": "عدم تماثل المعلومات",
+        "prompt": "«bilgi asimetrisi» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "ölçek ekonomisi",
+        "ar": "وفورات الحجم",
+        "prompt": "«ölçek ekonomisi» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "dağıtım adaleti",
+        "ar": "عدالة توزيعية",
+        "prompt": "«dağıtım adaleti» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "üretkenlik artışı",
+        "ar": "زيادة الإنتاجية",
+        "prompt": "«üretkenlik artışı» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "yapısal dönüşüm",
+        "ar": "تحول هيكلي",
+        "prompt": "«yapısal dönüşüm» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "döngüsel ekonomi",
+        "ar": "اقتصاد دائري",
+        "prompt": "«döngüsel ekonomi» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "الاقتصاد المعمق",
+        "cue": "kuşaklar arası adalet",
+        "ar": "عدالة بين الأجيال",
+        "prompt": "«kuşaklar arası adalet» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "operasyonelleştirme",
+        "ar": "تعريف إجرائي",
+        "prompt": "«operasyonelleştirme» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "seçim yanlılığı",
+        "ar": "انحياز الاختيار",
+        "prompt": "«seçim yanlılığı» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "karıştırıcı değişken",
+        "ar": "متغير مربك",
+        "prompt": "«karıştırıcı değişken» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "duyarlılık analizi",
+        "ar": "تحليل الحساسية",
+        "prompt": "«duyarlılık analizi» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "meta analiz",
+        "ar": "تحليل تلوي",
+        "prompt": "«meta analiz» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "tekrarlanabilirlik",
+        "ar": "قابلية التكرار",
+        "prompt": "«tekrarlanabilirlik» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "iç geçerlilik",
+        "ar": "صلاحية داخلية",
+        "prompt": "«iç geçerlilik» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "dış geçerlilik",
+        "ar": "صلاحية خارجية",
+        "prompt": "«dış geçerlilik» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "ölçüm hatası",
+        "ar": "خطأ القياس",
+        "prompt": "«ölçüm hatası» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "البحث المعمق",
+        "cue": "kanıt sentezi",
+        "ar": "تركيب الأدلة",
+        "prompt": "«kanıt sentezi» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "ince eleyip sık dokumak",
+        "ar": "يدقق بشدة",
+        "prompt": "«ince eleyip sık dokumak» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "gözden düşmek",
+        "ar": "يفقد مكانته",
+        "prompt": "«gözden düşmek» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "ipe un sermek",
+        "ar": "يختلق الأعذار للمماطلة",
+        "prompt": "«ipe un sermek» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "kaş yapayım derken göz çıkarmak",
+        "ar": "يفسد أكثر مما يصلح",
+        "prompt": "«kaş yapayım derken göz çıkarmak» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "lafı dolandırmak",
+        "ar": "يلف ويدور",
+        "prompt": "«lafı dolandırmak» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "taşın altına elini koymak",
+        "ar": "يتحمل المسؤولية",
+        "prompt": "«taşın altına elini koymak» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "nabza göre şerbet vermek",
+        "ar": "يجامل بحسب رغبة المخاطب",
+        "prompt": "«nabza göre şerbet vermek» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "pireyi deve yapmak",
+        "ar": "يضخم مشكلة صغيرة",
+        "prompt": "«pireyi deve yapmak» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "bir çuval inciri berbat etmek",
+        "ar": "يفسد عملاً كاملاً",
+        "prompt": "«bir çuval inciri berbat etmek» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "ağzından baklayı çıkarmak",
+        "ar": "يفشي ما كان يخفيه",
+        "prompt": "«ağzından baklayı çıkarmak» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "çıkmaz",
+        "ar": "طريق مسدود",
+        "prompt": "«çıkmaz» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "ödünleşim",
+        "ar": "مقايضة بين مصالح",
+        "prompt": "«ödünleşim» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "asgari müşterek",
+        "ar": "قاسم مشترك أدنى",
+        "prompt": "«asgari müşterek» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "iyi niyet",
+        "ar": "حسن نية",
+        "prompt": "«iyi niyet» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "karşılıklılık",
+        "ar": "معاملة بالمثل",
+        "prompt": "«karşılıklılık» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "bağlayıcılık",
+        "ar": "قوة إلزامية",
+        "prompt": "«bağlayıcılık» ifadesini bir konuşmada kullanarak savını nüanslı biçimde gerekçelendir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "çekince",
+        "ar": "تحفظ",
+        "prompt": "«çekince» ifadesinin anlamını somut bir örnek üzerinden açıkla ve bağlamın rolünü değerlendir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "uzlaşı zemini",
+        "ar": "أرضية توافق",
+        "prompt": "«uzlaşı zemini» kavramını kullanarak karmaşık bir tartışmada gözden kaçan bir ayrımı ortaya koy."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "zımni onay",
+        "ar": "موافقة ضمنية",
+        "prompt": "«zımni onay» ifadesini uygun bağlamda kullan, ardından aynı düşünceyi farklı bir üslupla dile getir."
+      },
+      {
+        "topic": "التفاوض المتقدم",
+        "cue": "nihai hüküm",
+        "ar": "حكم نهائي",
+        "prompt": "«nihai hüküm» hakkında ileri sürülebilecek bir genellemeyi sorgula ve karşı örnek geliştir."
+      }
+    ]
+  }
+}

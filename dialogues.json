@@ -1,0 +1,938 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "title": "التعارف",
+    "icon": "👋",
+    "es": "Tanışma",
+    "goal": "تقديم النفس",
+    "turns": [
+      [
+        "Merhaba! Adın ne?",
+        "مرحباً! ما اسمك؟"
+      ],
+      [
+        "Benim adım Ali. Senin adın ne?",
+        "اسمي علي. ما اسمك؟"
+      ],
+      [
+        "Ben Ayşe. Nerelisin?",
+        "أنا عائشة. من أين أنت؟"
+      ],
+      [
+        "Mısırlıyım. Memnun oldum!",
+        "أنا مصري. تشرفت بمعرفتك!"
+      ]
+    ]
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "title": "المقهى",
+    "icon": "☕",
+    "es": "Kafede",
+    "goal": "طلب مشروب",
+    "turns": [
+      [
+        "Ne içersiniz?",
+        "ماذا تشربون؟"
+      ],
+      [
+        "Bir çay, lütfen.",
+        "شاي من فضلك."
+      ],
+      [
+        "Başka bir şey ister misiniz?",
+        "هل ترغب في شيء آخر؟"
+      ],
+      [
+        "Hayır, teşekkür ederim.",
+        "لا، شكراً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "title": "العائلة",
+    "icon": "👪",
+    "es": "Aile",
+    "goal": "وصف الأسرة",
+    "turns": [
+      [
+        "Kardeşin var mı?",
+        "هل لديك إخوة؟"
+      ],
+      [
+        "Evet, bir ablam var.",
+        "نعم، لدي أخت كبرى."
+      ],
+      [
+        "Adı ne?",
+        "ما اسمها؟"
+      ],
+      [
+        "Adı Zeynep.",
+        "اسمها زينب."
+      ]
+    ]
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "title": "التسوق",
+    "icon": "🛍️",
+    "es": "Alışveriş",
+    "goal": "السؤال عن السعر",
+    "turns": [
+      [
+        "Bu gömlek kaç lira?",
+        "كم ليرة هذا القميص؟"
+      ],
+      [
+        "Üç yüz lira.",
+        "ثلاثمائة ليرة."
+      ],
+      [
+        "Deneyebilir miyim?",
+        "هل أستطيع تجربته؟"
+      ],
+      [
+        "Tabii, buyurun.",
+        "بالطبع تفضل."
+      ]
+    ]
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "title": "الاتجاهات",
+    "icon": "📍",
+    "es": "Yol tarifi",
+    "goal": "السؤال عن مكان",
+    "turns": [
+      [
+        "Affedersiniz, metro nerede?",
+        "عذراً أين المترو؟"
+      ],
+      [
+        "Bankanın yanında.",
+        "بجوار البنك."
+      ],
+      [
+        "Uzak mı?",
+        "هل هو بعيد؟"
+      ],
+      [
+        "Hayır, çok yakın.",
+        "لا، قريب جداً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-6",
+    "level": "A1",
+    "title": "الروتين",
+    "icon": "⏰",
+    "es": "Günlük hayat",
+    "goal": "وصف اليوم",
+    "turns": [
+      [
+        "Saat kaçta kalkıyorsun?",
+        "في أي ساعة تستيقظ؟"
+      ],
+      [
+        "Saat yedide kalkıyorum.",
+        "أستيقظ في السابعة."
+      ],
+      [
+        "Sonra ne yapıyorsun?",
+        "ماذا تفعل بعد ذلك؟"
+      ],
+      [
+        "Kahvaltı yapıyorum.",
+        "أتناول الإفطار."
+      ]
+    ]
+  },
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "title": "الفندق",
+    "icon": "🏨",
+    "es": "Otelde",
+    "goal": "تأكيد الحجز",
+    "turns": [
+      [
+        "Rezervasyonunuz var mı?",
+        "هل لديكم حجز؟"
+      ],
+      [
+        "Evet, Ali Kaya adına.",
+        "نعم باسم علي كايا."
+      ],
+      [
+        "Kaç gece kalacaksınız?",
+        "كم ليلة ستقيم؟"
+      ],
+      [
+        "Üç gece. Kahvaltı dahil mi?",
+        "ثلاث ليالٍ. هل الإفطار مشمول؟"
+      ]
+    ]
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "title": "العيادة",
+    "icon": "🩺",
+    "es": "Doktorda",
+    "goal": "وصف الأعراض",
+    "turns": [
+      [
+        "Şikâyetiniz nedir?",
+        "ما شكواك؟"
+      ],
+      [
+        "Dünden beri boğazım ağrıyor.",
+        "حلقي يؤلمني منذ أمس."
+      ],
+      [
+        "Ateşiniz var mı?",
+        "هل لديك حمى؟"
+      ],
+      [
+        "Biraz ateşim var, öksürüyorum.",
+        "لدي حمى خفيفة وأسعل."
+      ]
+    ]
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "title": "محطة القطار",
+    "icon": "🚆",
+    "es": "Tren istasyonunda",
+    "goal": "معرفة المواعيد",
+    "turns": [
+      [
+        "Ankara treni ne zaman kalkıyor?",
+        "متى ينطلق قطار أنقرة؟"
+      ],
+      [
+        "Saat iki buçukta.",
+        "في الثانية والنصف."
+      ],
+      [
+        "Hangi perondan?",
+        "من أي رصيف؟"
+      ],
+      [
+        "Üçüncü perondan.",
+        "من الرصيف الثالث."
+      ]
+    ]
+  },
+  {
+    "id": "a2-4",
+    "level": "A2",
+    "title": "المطعم",
+    "icon": "🍽️",
+    "es": "Restoranda",
+    "goal": "طلب وجبة",
+    "turns": [
+      [
+        "Sipariş vermek ister misiniz?",
+        "هل ترغب في الطلب؟"
+      ],
+      [
+        "Bir mercimek çorbası alayım.",
+        "أود حساء عدس."
+      ],
+      [
+        "İçecek olarak ne istersiniz?",
+        "ماذا ترغب للشرب؟"
+      ],
+      [
+        "Bir bardak su, lütfen.",
+        "كوب ماء من فضلك."
+      ]
+    ]
+  },
+  {
+    "id": "a2-5",
+    "level": "A2",
+    "title": "دعوة صديق",
+    "icon": "🎟️",
+    "es": "Davet",
+    "goal": "اقتراح موعد",
+    "turns": [
+      [
+        "Cumartesi sinemaya gidelim mi?",
+        "هل نذهب إلى السينما السبت؟"
+      ],
+      [
+        "Olur, saat kaçta?",
+        "حسناً في أي ساعة؟"
+      ],
+      [
+        "Akşam altıda buluşalım.",
+        "لنلتق في السادسة مساء."
+      ],
+      [
+        "Tamam, görüşürüz!",
+        "اتفقنا إلى اللقاء!"
+      ]
+    ]
+  },
+  {
+    "id": "a2-6",
+    "level": "A2",
+    "title": "الطقس",
+    "icon": "🌤️",
+    "es": "Hava durumu",
+    "goal": "التخطيط للخروج",
+    "turns": [
+      [
+        "Yarın hava nasıl olacak?",
+        "كيف سيكون الطقس غداً؟"
+      ],
+      [
+        "Yağmur yağacakmış.",
+        "يبدو أنها ستمطر."
+      ],
+      [
+        "O zaman müzeye gidelim.",
+        "إذن لنذهب إلى المتحف."
+      ],
+      [
+        "İyi fikir, şemsiyeni unutma.",
+        "فكرة جيدة لا تنس مظلتك."
+      ]
+    ]
+  },
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "title": "مقابلة عمل",
+    "icon": "💼",
+    "es": "İş görüşmesi",
+    "goal": "وصف الخبرة",
+    "turns": [
+      [
+        "Neden bizimle çalışmak istiyorsunuz?",
+        "لماذا تريد العمل معنا؟"
+      ],
+      [
+        "Becerilerimi geliştirmek istiyorum.",
+        "أرغب في تطوير مهاراتي."
+      ],
+      [
+        "Bu alanda deneyiminiz var mı?",
+        "هل لديك خبرة في هذا المجال؟"
+      ],
+      [
+        "İki yıl benzer bir işte çalıştım.",
+        "عملت سنتين في وظيفة مماثلة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "title": "تجربة سفر",
+    "icon": "🌍",
+    "es": "Seyahat anısı",
+    "goal": "سرد تجربة",
+    "turns": [
+      [
+        "Daha önce yurt dışında yaşadın mı?",
+        "هل عشت في الخارج من قبل؟"
+      ],
+      [
+        "Evet, bir yıl İzmir'de yaşadım.",
+        "نعم عشت سنة في إزمير."
+      ],
+      [
+        "Orada ne öğrendin?",
+        "ماذا تعلمت هناك؟"
+      ],
+      [
+        "Farklı bir kültüre uyum sağlamayı öğrendim.",
+        "تعلمت التأقلم مع ثقافة مختلفة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "title": "النصيحة",
+    "icon": "💬",
+    "es": "Tavsiye",
+    "goal": "اقتراح حل",
+    "turns": [
+      [
+        "Türkçemi nasıl geliştirebilirim?",
+        "كيف أحسن لغتي التركية؟"
+      ],
+      [
+        "Her gün konuşma pratiği yapmanı öneririm.",
+        "أنصحك بالتدرب على الحديث كل يوم."
+      ],
+      [
+        "Başka ne yapabilirim?",
+        "ماذا يمكنني فعله أيضاً؟"
+      ],
+      [
+        "İlgi alanlarına uygun podcastler dinleyebilirsin.",
+        "يمكنك الاستماع إلى بودكاست يناسب اهتماماتك."
+      ]
+    ]
+  },
+  {
+    "id": "b1-4",
+    "level": "B1",
+    "title": "الشكوى",
+    "icon": "🛠️",
+    "es": "Şikâyet",
+    "goal": "طلب استرداد",
+    "turns": [
+      [
+        "Size nasıl yardımcı olabilirim?",
+        "كيف أساعدك؟"
+      ],
+      [
+        "Aldığım cihaz çalışmıyor.",
+        "الجهاز الذي اشتريته لا يعمل."
+      ],
+      [
+        "Değişim mi, para iadesi mi istersiniz?",
+        "هل تريد الاستبدال أم استرداد المال؟"
+      ],
+      [
+        "Para iadesini tercih ederim.",
+        "أفضل استرداد المال."
+      ]
+    ]
+  },
+  {
+    "id": "b1-5",
+    "level": "B1",
+    "title": "سرد قصة",
+    "icon": "📖",
+    "es": "Bir olay anlatmak",
+    "goal": "ترتيب الأحداث",
+    "turns": [
+      [
+        "Gezi sırasında ne oldu?",
+        "ماذا حدث أثناء الرحلة؟"
+      ],
+      [
+        "Yürürken aniden yağmur başladı.",
+        "بينما كنا نمشي بدأ المطر فجأة."
+      ],
+      [
+        "Peki ne yaptınız?",
+        "وماذا فعلتم؟"
+      ],
+      [
+        "Yakındaki bir kafeye sığındık.",
+        "احتمينا بمقهى قريب."
+      ]
+    ]
+  },
+  {
+    "id": "b1-6",
+    "level": "B1",
+    "title": "ميزانية",
+    "icon": "💰",
+    "es": "Bütçe",
+    "goal": "اتخاذ قرار",
+    "turns": [
+      [
+        "Bu ay nasıl para biriktirebiliriz?",
+        "كيف نوفر المال هذا الشهر؟"
+      ],
+      [
+        "Dışarıda daha az yemek yiyebiliriz.",
+        "يمكننا تقليل الأكل خارج المنزل."
+      ],
+      [
+        "Bunun dışında ne önerirsin?",
+        "ماذا تقترح غير ذلك؟"
+      ],
+      [
+        "Harcamalarımızı haftalık takip edelim.",
+        "لنتابع مصروفاتنا أسبوعياً."
+      ]
+    ]
+  },
+  {
+    "id": "b2-1",
+    "level": "B2",
+    "title": "البيئة",
+    "icon": "🌿",
+    "es": "Çevre",
+    "goal": "تقديم حجة",
+    "turns": [
+      [
+        "Hava kirliliğini nasıl azaltabiliriz?",
+        "كيف نقلل تلوث الهواء؟"
+      ],
+      [
+        "Toplu taşımayı teşvik etmeliyiz.",
+        "علينا تشجيع النقل العام."
+      ],
+      [
+        "Bu tek başına yeterli olur mu?",
+        "هل يكفي هذا وحده؟"
+      ],
+      [
+        "Hayır, başka önlemlerle desteklenmeli.",
+        "لا، ينبغي دعمه بإجراءات أخرى."
+      ]
+    ]
+  },
+  {
+    "id": "b2-2",
+    "level": "B2",
+    "title": "التقنية",
+    "icon": "💻",
+    "es": "Teknoloji",
+    "goal": "موازنة الرأي",
+    "turns": [
+      [
+        "Teknoloji hayatımızı kolaylaştırıyor mu?",
+        "هل تسهل التقنية حياتنا؟"
+      ],
+      [
+        "Birçok açıdan evet, ancak bağımlılık da yaratabiliyor.",
+        "نعم من جوانب عديدة لكنها قد تسبب الاعتماد أيضاً."
+      ],
+      [
+        "Peki bu riski nasıl azaltırız?",
+        "كيف نخفض هذا الخطر؟"
+      ],
+      [
+        "Kullanım süremizi bilinçli biçimde sınırlayabiliriz.",
+        "يمكننا تحديد مدة الاستخدام بوعي."
+      ]
+    ]
+  },
+  {
+    "id": "b2-3",
+    "level": "B2",
+    "title": "التفاوض",
+    "icon": "🤝",
+    "es": "Müzakere",
+    "goal": "اقتراح بديل",
+    "turns": [
+      [
+        "Teklifiniz bütçemizi aşıyor.",
+        "عرضكم يتجاوز ميزانيتنا."
+      ],
+      [
+        "Ödeme koşullarını yeniden değerlendirebiliriz.",
+        "يمكننا إعادة النظر في شروط الدفع."
+      ],
+      [
+        "Nasıl bir düzenleme öneriyorsunuz?",
+        "ما التعديل الذي تقترحونه؟"
+      ],
+      [
+        "Ödemeyi üç taksite bölelim.",
+        "لنقسم الدفع على ثلاثة أقساط."
+      ]
+    ]
+  },
+  {
+    "id": "b2-4",
+    "level": "B2",
+    "title": "التعليم",
+    "icon": "🎓",
+    "es": "Eğitim",
+    "goal": "مناقشة الإصلاح",
+    "turns": [
+      [
+        "Eğitim sisteminde neyi değiştirirdiniz?",
+        "ماذا ستغير في نظام التعليم؟"
+      ],
+      [
+        "Eleştirel düşünmeye daha fazla önem verirdim.",
+        "سأعطي التفكير النقدي أهمية أكبر."
+      ],
+      [
+        "Bunu nasıl sağlardınız?",
+        "كيف ستحقق ذلك؟"
+      ],
+      [
+        "Öğrencileri tartışmaya teşvik eden etkinliklerle.",
+        "بأنشطة تشجع الطلاب على النقاش."
+      ]
+    ]
+  },
+  {
+    "id": "b2-5",
+    "level": "B2",
+    "title": "العمل عن بعد",
+    "icon": "🏠",
+    "es": "Uzaktan çalışma",
+    "goal": "الاختلاف بأدب",
+    "turns": [
+      [
+        "Evden çalışmak her zaman daha verimli.",
+        "العمل من المنزل أكثر إنتاجية دائماً."
+      ],
+      [
+        "Bu görüşe tamamen katılmıyorum.",
+        "لا أتفق تماماً مع هذا الرأي."
+      ],
+      [
+        "Neden farklı düşünüyorsun?",
+        "لماذا تفكر بطريقة مختلفة؟"
+      ],
+      [
+        "İşin niteliğini de göz önünde bulundurmalıyız.",
+        "علينا مراعاة طبيعة العمل أيضاً."
+      ]
+    ]
+  },
+  {
+    "id": "b2-6",
+    "level": "B2",
+    "title": "الإعلام",
+    "icon": "📰",
+    "es": "Medya",
+    "goal": "التحقق من المعلومات",
+    "turns": [
+      [
+        "Bu habere güveniyor musun?",
+        "هل تثق بهذا الخبر؟"
+      ],
+      [
+        "Önce başka kaynaklardan doğrulamak isterim.",
+        "أود التحقق منه من مصادر أخرى أولاً."
+      ],
+      [
+        "Neden bu kadar temkinlisin?",
+        "لماذا أنت حذر إلى هذا الحد؟"
+      ],
+      [
+        "Başlık, haberin içeriğini tam yansıtmıyor.",
+        "العنوان لا يعكس المحتوى بالكامل."
+      ]
+    ]
+  },
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "title": "البحث العلمي",
+    "icon": "🔬",
+    "es": "Bilimsel araştırma",
+    "goal": "نقد المنهج",
+    "turns": [
+      [
+        "Araştırmanın bulgularını nasıl yorumluyorsunuz?",
+        "كيف تفسر نتائج البحث؟"
+      ],
+      [
+        "Örneklemin sınırlı olması genellemeyi güçleştiriyor.",
+        "محدودية العينة تجعل التعميم صعباً."
+      ],
+      [
+        "Sonuçlar bütünüyle geçersiz mi?",
+        "هل النتائج غير صالحة كلياً؟"
+      ],
+      [
+        "Hayır, ancak ek çalışmalarla desteklenmeli.",
+        "لا، لكنها تحتاج إلى دعم بدراسات إضافية."
+      ]
+    ]
+  },
+  {
+    "id": "c1-2",
+    "level": "C1",
+    "title": "الحوكمة",
+    "icon": "🏛️",
+    "es": "Yönetişim",
+    "goal": "تحليل المؤسسات",
+    "turns": [
+      [
+        "Şeffaflık kurumların güvenilirliğini nasıl etkiler?",
+        "كيف تؤثر الشفافية في موثوقية المؤسسات؟"
+      ],
+      [
+        "Karar süreçlerini görünür kılarak güveni pekiştirebilir.",
+        "قد تعزز الثقة بإظهار عمليات اتخاذ القرار."
+      ],
+      [
+        "Tek başına yeterli midir?",
+        "هل تكفي وحدها؟"
+      ],
+      [
+        "Hesap verebilirlikle birlikte ele alınmalıdır.",
+        "ينبغي تناولها مع المساءلة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-3",
+    "level": "C1",
+    "title": "الوساطة",
+    "icon": "🤝",
+    "es": "Arabuluculuk",
+    "goal": "إدارة الخلاف",
+    "turns": [
+      [
+        "Taraflar arasında ciddi görüş ayrılıkları var.",
+        "هناك خلافات كبيرة بين الأطراف."
+      ],
+      [
+        "Önce ortak çıkarları belirlemek yerinde olur.",
+        "من المناسب تحديد المصالح المشتركة أولاً."
+      ],
+      [
+        "Peki uzlaşma sağlanamazsa?",
+        "وماذا إن تعذر التوافق؟"
+      ],
+      [
+        "Uyuşmazlığın kapsamını daraltmayı deneyebiliriz.",
+        "يمكننا محاولة تضييق نطاق النزاع."
+      ]
+    ]
+  },
+  {
+    "id": "c1-4",
+    "level": "C1",
+    "title": "الهوية",
+    "icon": "🎭",
+    "es": "Kimlik",
+    "goal": "تحليل الثقافة",
+    "turns": [
+      [
+        "Dil, kimliğin oluşumunda nasıl bir rol oynar?",
+        "ما دور اللغة في تشكيل الهوية؟"
+      ],
+      [
+        "Bireyin dünyayı anlamlandırma biçimini etkiler.",
+        "تؤثر في كيفية تفسير الفرد للعالم."
+      ],
+      [
+        "Bu etki tek yönlü müdür?",
+        "هل التأثير أحادي الاتجاه؟"
+      ],
+      [
+        "Hayır, toplumsal deneyimler de dili biçimlendirir.",
+        "لا، فالخبرات الاجتماعية تشكل اللغة أيضاً."
+      ]
+    ]
+  },
+  {
+    "id": "c1-5",
+    "level": "C1",
+    "title": "الأخلاقيات",
+    "icon": "⚖️",
+    "es": "Etik",
+    "goal": "مناقشة معضلة",
+    "turns": [
+      [
+        "Kamu yararı için mahremiyet sınırlandırılabilir mi?",
+        "هل يمكن تقييد الخصوصية للصالح العام؟"
+      ],
+      [
+        "Bu, müdahalenin orantılı olup olmadığına bağlıdır.",
+        "يعتمد على مدى تناسب التدخل."
+      ],
+      [
+        "Hangi ölçütleri kullanırdınız?",
+        "ما المعايير التي ستستخدمها؟"
+      ],
+      [
+        "Gereklilik ve daha az müdahaleci seçenekleri değerlendirirdim.",
+        "سأقيم الضرورة والبدائل الأقل تدخلاً."
+      ]
+    ]
+  },
+  {
+    "id": "c1-6",
+    "level": "C1",
+    "title": "الاقتصاد",
+    "icon": "📊",
+    "es": "Ekonomi",
+    "goal": "تحليل النتائج",
+    "turns": [
+      [
+        "Ekonomik büyüme refahı her zaman artırır mı?",
+        "هل يزيد النمو الاقتصادي الرفاه دائماً؟"
+      ],
+      [
+        "Gelirin nasıl dağıldığını da incelemek gerekir.",
+        "يجب دراسة كيفية توزيع الدخل أيضاً."
+      ],
+      [
+        "Başka hangi göstergeler önemlidir?",
+        "ما المؤشرات الأخرى المهمة؟"
+      ],
+      [
+        "Sağlık ve eğitime erişim de belirleyicidir.",
+        "الوصول إلى الصحة والتعليم عامل حاسم أيضاً."
+      ]
+    ]
+  },
+  {
+    "id": "c2-1",
+    "level": "C2",
+    "title": "البلاغة",
+    "icon": "🎤",
+    "es": "Retorik",
+    "goal": "تفسير المفارقة",
+    "turns": [
+      [
+        "Bu tutum ilk bakışta çelişkili değil mi?",
+        "ألا يبدو هذا الموقف متناقضاً للوهلة الأولى؟"
+      ],
+      [
+        "Bağlamı dikkate aldığımızda çelişki görünüşte kalıyor.",
+        "عند مراعاة السياق يتبين أن التناقض ظاهري."
+      ],
+      [
+        "Bu ayrımı nasıl temellendirirsiniz?",
+        "كيف تؤسس هذا التمييز؟"
+      ],
+      [
+        "İlkeyle ilkenin somut koşullardaki uygulanışını ayırarak.",
+        "بالتمييز بين المبدأ وتطبيقه في ظروف محددة."
+      ]
+    ]
+  },
+  {
+    "id": "c2-2",
+    "level": "C2",
+    "title": "التعبيرات الاصطلاحية",
+    "icon": "💡",
+    "es": "Deyimler",
+    "goal": "فهم الدلالات",
+    "turns": [
+      [
+        "Toplantıda neden bir türlü sonuca varamadık?",
+        "لماذا لم نتوصل إلى نتيجة في الاجتماع؟"
+      ],
+      [
+        "Herkes lafı dolandırdı, asıl meseleye gelmedik.",
+        "الجميع لف ودار ولم نصل إلى جوهر الموضوع."
+      ],
+      [
+        "Bir dahaki sefere ne yapalım?",
+        "ماذا نفعل في المرة القادمة؟"
+      ],
+      [
+        "İşi yokuşa sürmeden açıkça konuşalım.",
+        "لنتحدث بوضوح دون تعقيد الأمور."
+      ]
+    ]
+  },
+  {
+    "id": "c2-3",
+    "level": "C2",
+    "title": "النقد الأدبي",
+    "icon": "📚",
+    "es": "Edebiyat eleştirisi",
+    "goal": "تحليل السرد",
+    "turns": [
+      [
+        "Romanın anlatıcısını güvenilir buluyor musunuz?",
+        "هل ترى راوي الرواية موثوقاً؟"
+      ],
+      [
+        "Anlatının kendi içindeki çelişkiler buna kuşku düşürüyor.",
+        "التناقضات داخل السرد تثير الشك في ذلك."
+      ],
+      [
+        "Bu tercih metne ne katıyor?",
+        "ماذا يضيف هذا الاختيار للنص؟"
+      ],
+      [
+        "Okuru, anlatılanlarla anlatılmayanlar arasındaki gerilimi sorgulamaya itiyor.",
+        "يدفع القارئ إلى التساؤل عن التوتر بين المروي والمسكوت عنه."
+      ]
+    ]
+  },
+  {
+    "id": "c2-4",
+    "level": "C2",
+    "title": "الدبلوماسية",
+    "icon": "🌐",
+    "es": "Diplomasi",
+    "goal": "صياغة تسوية",
+    "turns": [
+      [
+        "Çok taraflı bir anlaşma hâlâ mümkün mü?",
+        "هل لا يزال اتفاق متعدد الأطراف ممكناً؟"
+      ],
+      [
+        "Ancak tarafların temel çekinceleri giderilirse.",
+        "فقط إذا عولجت التحفظات الأساسية للأطراف."
+      ],
+      [
+        "Peki çıkar çatışmaları sürerse?",
+        "وماذا إذا استمر تضارب المصالح؟"
+      ],
+      [
+        "Bağlayıcılığı kademeli olarak artıran bir model düşünülebilir.",
+        "يمكن التفكير في نموذج يزيد القوة الإلزامية تدريجياً."
+      ]
+    ]
+  },
+  {
+    "id": "c2-5",
+    "level": "C2",
+    "title": "السخرية",
+    "icon": "🎭",
+    "es": "İroni",
+    "goal": "فهم التلميح",
+    "turns": [
+      [
+        "Başarısız sunumdan sonra harika bir iş çıkardık dedi.",
+        "بعد العرض الفاشل قال لقد أنجزنا عملاً رائعاً."
+      ],
+      [
+        "Bunu söylerken ironik bir ton kullanmış olmalı.",
+        "لا بد أنه استخدم نبرة ساخرة."
+      ],
+      [
+        "Sözün gerçek anlamı neydi?",
+        "ما المعنى الحقيقي للكلام؟"
+      ],
+      [
+        "Başarı iddiasını değil, başarısızlığı vurguluyordu.",
+        "كان يؤكد الفشل لا ادعاء النجاح."
+      ]
+    ]
+  },
+  {
+    "id": "c2-6",
+    "level": "C2",
+    "title": "الاستدلال",
+    "icon": "🧠",
+    "es": "Akıl yürütme",
+    "goal": "دحض مغالطة",
+    "turns": [
+      [
+        "Ya bu öneriyi kabul ederiz ya da hiçbir ilerleme kaydedemeyiz.",
+        "إما نقبل هذا المقترح أو لا نحرز أي تقدم."
+      ],
+      [
+        "Bu, seçenekleri yapay biçimde ikiye indirgeyen bir akıl yürütme.",
+        "هذا استدلال يحصر الخيارات في اثنين بصورة مصطنعة."
+      ],
+      [
+        "Başka seçeneklerin varlığını nasıl gösterirsiniz?",
+        "كيف تثبت وجود خيارات أخرى؟"
+      ],
+      [
+        "Uygulanabilir bir karşı örnek sunarak iddianın zorunluluğunu çürütürüm.",
+        "أدحض حتمية الادعاء بتقديم مثال مضاد قابل للتنفيذ."
+      ]
+    ]
+  }
+]
